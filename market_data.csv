@@ -1,486 +1,486 @@
 ticker,company_name,sector,market_cap,total_debt,equity_volatility,lgd,last_updated,data_source
-AAPL,Apple Inc.,Technology,5023339642880.0,80111000000.0,0.254984,0.35,2026-12-25,yfinance
-MSFT,Microsoft Corporation,Technology,3465285206016.0,57200000000.0,0.349569,0.35,2026-12-25,yfinance
-JPM,JPMorgan Chase & Co.,Financial Services,827222392832.0,531499000000.0,0.228054,0.55,2026-12-25,yfinance
-JNJ,Johnson & Johnson,Healthcare,620508348416.0,44651000000.0,0.215975,0.35,2026-12-25,yfinance
-PG,The Procter & Gamble Company,Consumer Defensive,409065553920.0,38925000000.0,0.204054,0.35,2026-12-25,yfinance
-F,Ford Motor Company,Consumer Cyclical,50913521664.0,165433000000.0,0.377546,0.4,2026-12-25,yfinance
-M,"Macy's, Inc.",Consumer Cyclical,4667177984.0,5089000000.0,0.459931,0.4,2026-12-25,yfinance
-CCL,Carnival Corporation Ltd.,Consumer Cyclical,40730853376.0,25162000000.0,0.485126,0.4,2026-12-25,yfinance
-AAL,American Airlines Group Inc.,Industrials,8163459072.0,37207000000.0,0.48613,0.4,2026-12-25,yfinance
-AMC,"AMC Entertainment Holdings, Inc.",Communication Services,3490084096.0,7560000000.0,0.868343,0.4,2026-12-25,yfinance
-C,Citigroup Inc.,Financial Services,185747046400.0,407303000000.0,0.304614,0.55,2026-12-25,yfinance
-BAC,Bank of America Corporation,Financial Services,327414939648.0,380917000000.0,0.230779,0.55,2026-12-25,yfinance
-GS,"The Goldman Sachs Group, Inc.",Financial Services,236282740736.0,480188000000.0,0.340957,0.55,2026-12-25,yfinance
-MS,Morgan Stanley,Financial Services,263622983680.0,416503000000.0,0.30706,0.55,2026-12-25,yfinance
-WFC,Wells Fargo & Company,Financial Services,239667724288.0,221043000000.0,0.265548,0.55,2026-12-25,yfinance
-GOOGL,Alphabet Inc.,Communication Services,3601035427840.0,141917000000.0,0.351185,0.4,2026-12-25,yfinance
-AMZN,"Amazon.com, Inc.",Consumer Cyclical,2965070413824.0,271949000000.0,0.34612,0.4,2026-12-25,yfinance
-META,"Meta Platforms, Inc.",Communication Services,1883668611072.0,114842000000.0,0.434647,0.4,2026-12-25,yfinance
-NVDA,NVIDIA Corporation,Technology,3403919917056.0,38351000000.0,0.531725,0.35,2026-12-25,yfinance
-TSLA,"Tesla, Inc.",Consumer Cyclical,1555489226752.0,16445000000.0,0.48873,0.4,2026-12-25,yfinance
-ORCL,Oracle Corporation,Technology,376859230208.0,155931000000.0,0.615905,0.35,2026-12-25,yfinance
-CRM,"Salesforce, Inc.",Technology,124709314560.0,41743000000.0,0.47995,0.35,2026-12-25,yfinance
-ADBE,Adobe Inc.,Technology,81459560448.0,6762000000.0,0.425859,0.35,2026-12-25,yfinance
-INTC,Intel Corporation,Technology,303327051776.0,50134000000.0,0.88604,0.35,2026-12-25,yfinance
-AMD,"Advanced Micro Devices, Inc.",Technology,796252045312.0,8916000000.0,0.785917,0.35,2026-12-25,yfinance
-QCOM,QUALCOMM Incorporated,Technology,176400203776.0,15112000000.0,0.587306,0.35,2026-12-25,yfinance
-TXN,Texas Instruments Incorporated,Technology,268365201408.0,13555000000.0,0.492305,0.35,2026-12-25,yfinance
-CSCO,"Cisco Systems, Inc.",Technology,525252362240.0,29799000000.0,0.400419,0.35,2026-12-25,yfinance
-IBM,International Business Machines Corporation,Technology,268915228672.0,67140000000.0,0.521698,0.35,2026-12-25,yfinance
-NOW,"ServiceNow, Inc.",Technology,83303219200.0,8415000000.0,0.671166,0.35,2026-12-25,yfinance
-AMAT,"Applied Materials, Inc.",Technology,234186178560.0,7346000000.0,0.686948,0.35,2026-12-25,yfinance
-MU,"Micron Technology, Inc.",Technology,859512700928.0,5179000000.0,0.882978,0.35,2026-12-25,yfinance
-LRCX,Lam Research Corporation,Technology,223664062464.0,3735444000.0,0.734021,0.35,2026-12-25,yfinance
-KLAC,KLA Corporation,Technology,180590608384.0,5992644000.0,0.695349,0.35,2026-12-25,yfinance
-SNPS,"Synopsys, Inc.",Technology,81011638272.0,10841789000.0,0.48659,0.35,2026-12-25,yfinance
-CDNS,"Cadence Design Systems, Inc.",Technology,76721856512.0,2812517000.0,0.470165,0.35,2026-12-25,yfinance
-PANW,"Palo Alto Networks, Inc.",Technology,411279949824.0,2641000000.0,0.550821,0.35,2026-12-25,yfinance
-CRWD,"CrowdStrike Holdings, Inc.",Technology,267584094208.0,820179000.0,0.611644,0.35,2026-12-25,yfinance
-FTNT,"Fortinet, Inc.",Technology,148514226176.0,497100000.0,0.535057,0.35,2026-12-25,yfinance
-NET,"Cloudflare, Inc.",Technology,142253064192.0,4707458000.0,0.73109,0.35,2026-12-25,yfinance
-DDOG,"Datadog, Inc.",Technology,71064010752.0,1307234000.0,0.725545,0.35,2026-12-25,yfinance
-ZS,"Zscaler, Inc.",Technology,47502131200.0,1855824000.0,0.754995,0.35,2026-12-25,yfinance
-TEAM,Atlassian Corporation,Technology,32408438784.0,1226968000.0,0.782549,0.35,2026-12-25,yfinance
-HUBS,"HubSpot, Inc.",Technology,7862181888.0,224036000.0,0.755641,0.35,2026-12-25,yfinance
-WDAY,"Workday, Inc.",Technology,39755517952.0,3772000000.0,0.536627,0.35,2026-12-25,yfinance
-SNOW,Snowflake Inc.,Technology,106307895296.0,2763815000.0,0.647883,0.35,2026-12-25,yfinance
-PLTR,Palantir Technologies Inc.,Technology,501561032704.0,225267000.0,0.602815,0.35,2026-12-25,yfinance
-APP,AppLovin Corporation,Communication Services,167533002752.0,3516136000.0,0.813894,0.4,2026-12-25,yfinance
-UBER,"Uber Technologies, Inc.",Technology,125923852288.0,17737000000.0,0.342057,0.35,2026-12-25,yfinance
-LYFT,"Lyft, Inc.",Technology,6129477120.0,1261027000.0,0.475341,0.35,2026-12-25,yfinance
-ABNB,"Airbnb, Inc.",Consumer Cyclical,110170546176.0,2406000000.0,0.386176,0.4,2026-12-25,yfinance
-DASH,"DoorDash, Inc.",Consumer Cyclical,77316120576.0,3298000000.0,0.474975,0.4,2026-12-25,yfinance
-SPOT,Spotify Technology S.A.,Communication Services,127754616832.0,452000000.0,0.46726,0.4,2026-12-25,yfinance
-RBLX,Roblox Corporation,Communication Services,55546511360.0,1910000000.0,0.763407,0.4,2026-12-25,yfinance
-U,Unity Software Inc.,Technology,23740397568.0,2238445000.0,0.740944,0.35,2026-12-25,yfinance
-HOOD,"Robinhood Markets, Inc.",Financial Services,69013651456.0,22140000000.0,0.70894,0.55,2026-12-25,yfinance
-COIN,"Coinbase Global, Inc.",Financial Services,26931736576.0,6885686000.0,0.743455,0.55,2026-12-25,yfinance
-MSTR,Strategy Inc,Technology,28708198400.0,6776227000.0,0.858385,0.35,2026-12-25,yfinance
-BRK-B,Berkshire Hathaway Inc.,Financial Services,1248877477888.0,130783000000.0,0.151669,0.55,2026-12-25,yfinance
-V,Visa Inc.,Financial Services,834106097664.0,22071000000.0,0.228221,0.55,2026-12-25,yfinance
-MA,Mastercard Incorporated,Financial Services,597182513152.0,23938000000.0,0.234909,0.55,2026-12-25,yfinance
-AXP,American Express Company,Financial Services,205631471616.0,59953000000.0,0.262786,0.55,2026-12-25,yfinance
-BLK,"BlackRock, Inc.",Financial Services,176356179968.0,14985000000.0,0.286797,0.55,2026-12-25,yfinance
-SCHW,The Charles Schwab Corporation,Financial Services,164902780928.0,40698000000.0,0.264033,0.55,2026-12-25,yfinance
-USB,U.S. Bancorp,Financial Services,83457662976.0,73040000000.0,0.229182,0.55,2026-12-25,yfinance
-PNC,"The PNC Financial Services Group, Inc.",Financial Services,80545939456.0,79757000000.0,0.219035,0.55,2026-12-25,yfinance
-TFC,Truist Financial Corporation,Financial Services,51355230208.0,65788000000.0,0.247766,0.55,2026-12-25,yfinance
-COF,Capital One Financial Corporation,Financial Services,103391526912.0,49162000000.0,0.312276,0.55,2026-12-25,yfinance
-SYF,Synchrony Financial,Financial Services,19964166144.0,17025000000.0,0.315336,0.55,2026-12-25,yfinance
-AIG,"American International Group, Inc.",Financial Services,40142721024.0,10410000000.0,0.234897,0.55,2026-12-25,yfinance
-MET,"MetLife, Inc.",Financial Services,57929793536.0,21675000000.0,0.25585,0.55,2026-12-25,yfinance
-PRU,"Prudential Financial, Inc.",Financial Services,38175899648.0,25404000000.0,0.251289,0.55,2026-12-25,yfinance
-ALL,The Allstate Corporation,Financial Services,65393479680.0,7494000000.0,0.263929,0.55,2026-12-25,yfinance
-TRV,"The Travelers Companies, Inc.",Financial Services,79105196032.0,9813000000.0,0.214435,0.55,2026-12-25,yfinance
-PGR,The Progressive Corporation,Financial Services,133044551680.0,8389000000.0,0.267304,0.55,2026-12-25,yfinance
-CB,Chubb Limited,Financial Services,138687119360.0,18777000000.0,0.197387,0.55,2026-12-25,yfinance
-MMC,Marsh & McLennan Companies,Financial Services,98000000000.0,12000000000.0,0.195,0.55,2026-04-21,cached — fetch failed 2026-12-25
-AON,Aon plc,Financial Services,69757280256.0,28948000000.0,0.29853,0.55,2026-12-25,yfinance
-ICE,"Intercontinental Exchange, Inc.",Financial Services,101645172736.0,23989000000.0,0.262821,0.55,2026-12-25,yfinance
-CME,CME Group Inc.,Financial Services,115240394752.0,3425100000.0,0.249146,0.55,2026-12-25,yfinance
-SPGI,S&P Global Inc.,Financial Services,136296480768.0,13465000000.0,0.32065,0.55,2026-12-25,yfinance
-MCO,Moody's Corporation,Financial Services,83711893504.0,7492000000.0,0.296722,0.55,2026-12-25,yfinance
-MSCI,MSCI Inc.,Financial Services,46764572672.0,6866100000.0,0.308331,0.55,2026-12-25,yfinance
-FIS,"Fidelity National Information Services, Inc.",Technology,12891911168.0,20846000000.0,0.460194,0.35,2026-12-25,yfinance
-GPN,Global Payments Inc.,Industrials,23904552960.0,23704090000.0,0.451918,0.4,2026-12-25,yfinance
-WEX,WEX Inc.,Technology,5926373888.0,5321100000.0,0.422581,0.35,2026-12-25,yfinance
-UNH,UnitedHealth Group Incorporated,Healthcare,313921536000.0,74331000000.0,0.377998,0.35,2026-12-25,yfinance
-LLY,Eli Lilly and Company,Healthcare,1202336563200.0,49503000000.0,0.348923,0.35,2026-12-25,yfinance
-ABBV,AbbVie Inc.,Healthcare,517239865344.0,80903000000.0,0.251944,0.35,2026-12-25,yfinance
-MRK,"Merck & Co., Inc.",Healthcare,342324019200.0,53777000000.0,0.292267,0.35,2026-12-25,yfinance
-PFE,Pfizer Inc.,Healthcare,152243093504.0,62671000000.0,0.216917,0.35,2026-12-25,yfinance
-TMO,Thermo Fisher Scientific Inc.,Healthcare,269835599872.0,41370000000.0,0.31149,0.35,2026-12-25,yfinance
-ABT,Abbott Laboratories,Healthcare,187101659136.0,31159000000.0,0.288384,0.35,2026-12-25,yfinance
-DHR,Danaher Corporation,Healthcare,168488599552.0,26482000000.0,0.312668,0.35,2026-12-25,yfinance
-BMY,Bristol-Myers Squibb Company,Healthcare,115552174080.0,44810000000.0,0.289177,0.35,2026-12-25,yfinance
-AMGN,Amgen Inc.,Healthcare,257711865856.0,54007000000.0,0.293233,0.35,2026-12-25,yfinance
-GILD,"Gilead Sciences, Inc.",Healthcare,202584506368.0,26231000000.0,0.27872,0.35,2026-12-25,yfinance
-ISRG,"Intuitive Surgical, Inc.",Healthcare,151927013376.0,0.0,0.369009,0.35,2026-12-25,yfinance
-SYK,Stryker Corporation,Healthcare,113819000832.0,14930000000.0,0.334615,0.35,2026-12-25,yfinance
-BSX,Boston Scientific Corporation,Healthcare,68197715968.0,11953000000.0,0.415701,0.35,2026-12-25,yfinance
-HCA,"HCA Healthcare, Inc.",Healthcare,107677810688.0,52426000000.0,0.33657,0.35,2026-12-25,yfinance
-ELV,"Elevance Health, Inc.",Healthcare,83728138240.0,30757000000.0,0.364317,0.35,2026-12-25,yfinance
-CI,The Cigna Group,Healthcare,69751758848.0,31142000000.0,0.27226,0.35,2026-12-25,yfinance
-HUM,Humana Inc.,Healthcare,52258123776.0,12504000000.0,0.487939,0.35,2026-12-25,yfinance
-CNC,Centene Corporation,Healthcare,31857625088.0,15542000000.0,0.472183,0.35,2026-12-25,yfinance
-MOH,"Molina Healthcare, Inc.",Healthcare,11947014144.0,3950000000.0,0.545644,0.35,2026-12-25,yfinance
-ZBH,"Zimmer Biomet Holdings, Inc.",Healthcare,20180142080.0,7504200000.0,0.327162,0.35,2026-12-25,yfinance
-BAX,Baxter International Inc.,Healthcare,13673512960.0,8807000000.0,0.424371,0.35,2026-12-25,yfinance
-BDX,"Becton, Dickinson and Company",Healthcare,57691910144.0,16808000000.0,0.261858,0.35,2026-12-25,yfinance
-EW,Edwards Lifesciences Corporation,Healthcare,61019000832.0,704500000.0,0.25376,0.35,2026-12-25,yfinance
-HOLX,"Hologic, Inc.",Healthcare,16968846336.0,2520300000.0,0.161398,0.35,2026-06-09,cached — fetch failed 2026-12-25
-IDXX,"IDEXX Laboratories, Inc.",Healthcare,57682575360.0,972963000.0,0.353439,0.35,2026-12-25,yfinance
-IQV,IQVIA Holdings Inc.,Healthcare,45595217920.0,16314000000.0,0.410793,0.35,2026-12-25,yfinance
-MCK,McKesson Corporation,Healthcare,126177968128.0,11161000000.0,0.310665,0.35,2026-12-25,yfinance
-COR,"Cencora, Inc.",Healthcare,69161164800.0,11723241000.0,0.330123,0.35,2026-12-25,yfinance
-CAH,"Cardinal Health, Inc.",Healthcare,64452456448.0,8815000000.0,0.265211,0.35,2026-12-25,yfinance
-WMT,Walmart Inc.,Consumer Defensive,987512373248.0,73755000000.0,0.261984,0.35,2026-12-25,yfinance
-COST,Costco Wholesale Corporation,Consumer Defensive,466765152256.0,8576000000.0,0.203759,0.35,2026-12-25,yfinance
-HD,"The Home Depot, Inc.",Consumer Cyclical,331686084608.0,61971000000.0,0.268418,0.4,2026-12-25,yfinance
-LOW,"Lowe's Companies, Inc.",Consumer Cyclical,123093917696.0,42023000000.0,0.296857,0.4,2026-12-25,yfinance
-TGT,Target Corporation,Consumer Defensive,71510622208.0,18689000000.0,0.3181,0.35,2026-12-25,yfinance
-MCD,McDonald's Corporation,Consumer Cyclical,202581393408.0,54535000000.0,0.206086,0.4,2026-12-25,yfinance
-SBUX,Starbucks Corporation,Consumer Cyclical,121603063808.0,22413600000.0,0.271228,0.4,2026-12-25,yfinance
-NKE,"NIKE, Inc.",Consumer Cyclical,49445933056.0,11072000000.0,0.371435,0.4,2026-12-25,yfinance
-TJX,"The TJX Companies, Inc.",Consumer Cyclical,152720490496.0,14317000000.0,0.251482,0.4,2026-12-25,yfinance
-BKNG,Booking Holdings Inc.,Consumer Cyclical,113786290176.0,20576000000.0,0.393569,0.4,2026-12-25,yfinance
-EXPE,"Expedia Group, Inc.",Consumer Cyclical,27969306624.0,5686000000.0,0.518361,0.4,2026-12-25,yfinance
-YUM,"Yum! Brands, Inc.",Consumer Cyclical,45035266048.0,11600000000.0,0.241606,0.4,2026-12-25,yfinance
-QSR,Restaurant Brands International Inc.,Consumer Cyclical,36785643520.0,15692000000.0,0.24881,0.4,2026-12-25,yfinance
-DPZ,"Domino's Pizza, Inc.",Consumer Cyclical,12454774784.0,5121823000.0,0.316512,0.4,2026-12-25,yfinance
-DKNG,DraftKings Inc.,Consumer Cyclical,8819752960.0,2283207000.0,0.582746,0.4,2026-12-25,yfinance
-LVS,Las Vegas Sands Corp.,Consumer Cyclical,21988642816.0,15444000000.0,0.336667,0.4,2026-12-25,yfinance
-WYNN,"Wynn Resorts, Limited",Consumer Cyclical,8293348864.0,12355514000.0,0.331599,0.4,2026-12-25,yfinance
-CZR,"Caesars Entertainment, Inc.",Consumer Cyclical,6053071360.0,24746000000.0,0.370286,0.4,2026-12-25,yfinance
-MGM,MGM Resorts International,Consumer Cyclical,8415130112.0,29418737000.0,0.392879,0.4,2026-12-25,yfinance
-KO,The Coca-Cola Company,Consumer Defensive,404679950336.0,41619000000.0,0.189266,0.35,2026-12-25,yfinance
-PEP,"PepsiCo, Inc.",Consumer Defensive,193413840896.0,51881000000.0,0.223099,0.35,2026-12-25,yfinance
-MDLZ,"Mondelez International, Inc.",Consumer Defensive,80874414080.0,22334000000.0,0.238017,0.35,2026-12-25,yfinance
-GIS,"General Mills, Inc.",Consumer Defensive,16544151552.0,13615600000.0,0.316315,0.35,2026-12-25,yfinance
-CAG,"Conagra Brands, Inc.",Consumer Defensive,6459377664.0,7760100000.0,0.338718,0.35,2026-12-25,yfinance
-SJM,The J. M. Smucker Company,Consumer Defensive,13896187904.0,6897100000.0,0.290725,0.35,2026-12-25,yfinance
-HRL,Hormel Foods Corporation,Consumer Defensive,10308619264.0,2855123000.0,0.323167,0.35,2026-12-25,yfinance
-TSN,"Tyson Foods, Inc.",Consumer Defensive,21986764800.0,7750000000.0,0.270472,0.35,2026-12-25,yfinance
-MKC,"McCormick & Company, Incorporated",Consumer Defensive,12939311104.0,5018200000.0,0.33122,0.35,2026-12-25,yfinance
-CLX,The Clorox Company,Consumer Defensive,12822239232.0,5594000000.0,0.333854,0.35,2026-12-25,yfinance
-CL,Colgate-Palmolive Company,Consumer Defensive,76558794752.0,7716000000.0,0.231534,0.35,2026-12-25,yfinance
-KMB,Kimberly-Clark Corporation,Consumer Defensive,63423344640.0,6491000000.0,0.258485,0.35,2026-12-25,yfinance
-CHD,"Church & Dwight Co., Inc.",Consumer Defensive,26140549120.0,2206900000.0,0.21869,0.35,2026-12-25,yfinance
-EL,The Estée Lauder Companies Inc.,Consumer Defensive,37707730944.0,9200000000.0,0.487195,0.35,2026-12-25,yfinance
-ULTA,"Ulta Beauty, Inc.",Consumer Cyclical,25714843648.0,2524031000.0,0.351789,0.4,2026-12-25,yfinance
-XOM,ExxonMobil Holdings Corporation,Energy,653328318464.0,34250000000.0,0.281464,0.45,2026-12-25,yfinance
-CVX,Chevron Corporation,Energy,409236406272.0,33534000000.0,0.257301,0.45,2026-12-25,yfinance
-COP,ConocoPhillips,Energy,161081344000.0,23262000000.0,0.316665,0.45,2026-12-25,yfinance
-SLB,SLB N.V.,Energy,69417672704.0,12800000000.0,0.375845,0.45,2026-12-25,yfinance
-EOG,"EOG Resources, Inc.",Energy,76590489600.0,8262000000.0,0.308787,0.45,2026-12-25,yfinance
-MPC,Marathon Petroleum Corporation,Energy,99693436928.0,34454000000.0,0.381251,0.45,2026-12-25,yfinance
-PSX,Phillips 66,Energy,98614190080.0,18530000000.0,0.33112,0.45,2026-12-25,yfinance
-VLO,Valero Energy Corporation,Energy,101937831936.0,11001000000.0,0.398896,0.45,2026-12-25,yfinance
-OXY,Occidental Petroleum Corporation,Energy,52534468608.0,12617000000.0,0.36105,0.45,2026-12-25,yfinance
-HAL,Halliburton Company,Energy,25649188864.0,8198000000.0,0.349316,0.45,2026-12-25,yfinance
-DVN,Devon Energy Corporation,Energy,49680146432.0,11040000000.0,0.363808,0.45,2026-12-25,yfinance
-FANG,"Diamondback Energy, Inc.",Energy,51562635264.0,13230000000.0,0.341285,0.45,2026-12-25,yfinance
-BKR,Baker Hughes Company,Energy,48482091008.0,18264000000.0,0.363135,0.45,2026-12-25,yfinance
-APA,APA Corporation,Energy,14071533568.0,3426000000.0,0.455103,0.45,2026-12-25,yfinance
-CVI,"CVR Energy, Inc.",Energy,3158364672.0,1798000000.0,0.603887,0.45,2026-12-25,yfinance
-CTRA,Coterra Energy Inc.,Energy,24724652032.0,4017000000.0,0.303225,0.45,2026-07-07,cached — fetch failed 2026-12-25
-EQT,EQT Corporation,Energy,30495535104.0,5552552000.0,0.301053,0.45,2026-12-25,yfinance
-RRC,Range Resources Corporation,Energy,11198462976.0,918257000.0,0.363371,0.45,2026-12-25,yfinance
-AR,Antero Resources Corporation,Energy,10510194688.0,4652965000.0,0.37185,0.45,2026-12-25,yfinance
-NOV,NOV Inc.,Energy,6406529024.0,2319000000.0,0.353279,0.45,2026-12-25,yfinance
-BA,The Boeing Company,Industrials,128551223296.0,45920000000.0,0.34771,0.4,2026-12-25,yfinance
-CAT,Caterpillar Inc.,Industrials,269422313472.0,45201000000.0,0.437175,0.4,2026-12-25,yfinance
-GE,GE Aerospace,Industrials,372130709504.0,19325000000.0,0.35457,0.4,2026-12-25,yfinance
-HON,Honeywell International Inc.,Industrials,74414227456.0,16593000000.0,0.284362,0.4,2026-12-25,yfinance
-RTX,RTX Corporation,Industrials,285244751872.0,38874000000.0,0.257645,0.4,2026-12-25,yfinance
-LMT,Lockheed Martin Corporation,Industrials,144329392128.0,20498000000.0,0.313736,0.4,2026-12-25,yfinance
-UPS,"United Parcel Service, Inc.",Industrials,98029666304.0,30290000000.0,0.301863,0.4,2026-12-25,yfinance
-FDX,FedEx Corporation,Industrials,72953102336.0,34128000000.0,0.292036,0.4,2026-12-25,yfinance
-DE,Deere & Company,Industrials,172888178688.0,64180000000.0,0.33767,0.4,2026-12-25,yfinance
-MMM,3M Company,Industrials,96623263744.0,14997000000.0,0.278506,0.4,2026-12-25,yfinance
-NOC,Northrop Grumman Corporation,Industrials,82715631616.0,16635000000.0,0.291914,0.4,2026-12-25,yfinance
-GD,General Dynamics Corporation,Industrials,103041703936.0,9030000000.0,0.232838,0.4,2026-12-25,yfinance
-HII,"Huntington Ingalls Industries, Inc.",Industrials,12695843840.0,2929000000.0,0.401527,0.4,2026-12-25,yfinance
-LHX,"L3Harris Technologies, Inc.",Industrials,51158650880.0,10996000000.0,0.299258,0.4,2026-12-25,yfinance
-TDG,TransDigm Group Incorporated,Industrials,70873440256.0,34785000000.0,0.291528,0.4,2026-12-25,yfinance
-HWM,Howmet Aerospace Inc.,Industrials,99351494656.0,4621000000.0,0.388491,0.4,2026-12-25,yfinance
-TXT,Textron Inc.,Industrials,13960253440.0,3804000000.0,0.296722,0.4,2026-12-25,yfinance
-WWD,"Woodward, Inc.",Industrials,22009737216.0,1440657000.0,0.397587,0.4,2026-12-25,yfinance
-AXON,"Axon Enterprise, Inc.",Industrials,35873554432.0,2968898000.0,0.673239,0.4,2026-12-25,yfinance
-IR,Ingersoll Rand Inc.,Industrials,32799129600.0,4838800000.0,0.345457,0.4,2026-12-25,yfinance
-ITW,Illinois Tool Works Inc.,Industrials,79891456000.0,9372000000.0,0.221101,0.4,2026-12-25,yfinance
-EMR,Emerson Electric Co.,Industrials,90256179200.0,12869000000.0,0.337695,0.4,2026-12-25,yfinance
-ETN,Eaton Corporation plc,Industrials,130256281600.0,20922000000.0,0.457069,0.4,2026-12-25,yfinance
-ROK,"Rockwell Automation, Inc.",Industrials,44378722304.0,3639000000.0,0.363342,0.4,2026-12-25,yfinance
-AME,"AMETEK, Inc.",Industrials,55368830976.0,6669387000.0,0.265666,0.4,2026-12-25,yfinance
-PH,Parker-Hannifin Corporation,Industrials,120510701568.0,17478000000.0,0.285576,0.4,2026-12-25,yfinance
-DOV,Dover Corporation,Industrials,26094778368.0,3264590000.0,0.26914,0.4,2026-12-25,yfinance
-FAST,Fastenal Company,Industrials,60153016320.0,451700000.0,0.252076,0.4,2026-12-25,yfinance
-GWW,"W.W. Grainger, Inc.",Industrials,67092164608.0,3068000000.0,0.246328,0.4,2026-12-25,yfinance
-MSC,Studio City International Holdings Limited,Consumer Cyclical,184152816.0,1958982000.0,0.966904,0.4,2026-12-25,yfinance
-CTAS,Cintas Corporation,Industrials,90691903488.0,2711374000.0,0.242305,0.4,2026-12-25,yfinance
-VRSK,"Verisk Analytics, Inc.",Industrials,27639308288.0,4632800000.0,0.37052,0.4,2026-12-25,yfinance
-BR,"Broadridge Financial Solutions, Inc.",Technology,22428966912.0,3601700000.0,0.313077,0.35,2026-12-25,yfinance
-PAYC,"Paycom Software, Inc.",Technology,11058742272.0,823500000.0,0.463177,0.35,2026-12-25,yfinance
-ADP,"Automatic Data Processing, Inc.",Technology,125371645952.0,5273300000.0,0.282317,0.35,2026-12-25,yfinance
-PAYX,"Paychex, Inc.",Technology,40197316608.0,4620900000.0,0.315418,0.35,2026-12-25,yfinance
-NEE,"NextEra Energy, Inc.",Utilities,176068837376.0,113932000000.0,0.214177,0.4,2026-12-25,yfinance
-DUK,Duke Energy Corporation,Utilities,100691525632.0,93780000000.0,0.166142,0.4,2026-12-25,yfinance
-SO,The Southern Company,Utilities,109882949632.0,75495000000.0,0.176306,0.4,2026-12-25,yfinance
-D,"Dominion Energy, Inc.",Utilities,58913337344.0,54646000000.0,0.207735,0.4,2026-12-25,yfinance
-AEP,"American Electric Power Company, Inc.",Utilities,69007826944.0,55095000000.0,0.188742,0.4,2026-12-25,yfinance
-EXC,Exelon Corporation,Utilities,45587197952.0,53193000000.0,0.197668,0.4,2026-12-25,yfinance
-XEL,Xcel Energy Inc.,Utilities,51491168256.0,42713000000.0,0.193236,0.4,2026-12-25,yfinance
-ES,Eversource Energy,Utilities,26484000768.0,29178907000.0,0.211203,0.4,2026-12-25,yfinance
-ED,"Consolidated Edison, Inc.",Utilities,43833118720.0,27989000000.0,0.175842,0.4,2026-12-25,yfinance
-PCG,PG&E Corporation,Utilities,33058469888.0,65478000000.0,0.368727,0.4,2026-12-25,yfinance
-EIX,Edison International,Utilities,24949602304.0,42714000000.0,0.386099,0.4,2026-12-25,yfinance
-WEC,"WEC Energy Group, Inc.",Utilities,38775033856.0,23173800000.0,0.171144,0.4,2026-12-25,yfinance
-DTE,DTE Energy Company,Utilities,28682790912.0,28782000000.0,0.180461,0.4,2026-12-25,yfinance
-ETR,Entergy Corporation,Utilities,50998493184.0,34812523000.0,0.212221,0.4,2026-12-25,yfinance
-FE,FirstEnergy Corp.,Utilities,26803431424.0,30052000000.0,0.162028,0.4,2026-12-25,yfinance
-AES,The AES Corporation,Utilities,10732012544.0,33264000000.0,0.258901,0.4,2026-12-02,cached — fetch failed 2026-12-25
-NRG,"NRG Energy, Inc.",Utilities,22986827776.0,23130000000.0,0.546675,0.4,2026-12-25,yfinance
-VST,Vistra Corp.,Utilities,50481569792.0,21146000000.0,0.54328,0.4,2026-12-25,yfinance
-PLD,"Prologis, Inc.",Real Estate,129350926336.0,36832482000.0,0.212121,0.5,2026-12-25,yfinance
-AMT,American Tower Corporation,Real Estate,94742249472.0,45294200000.0,0.287069,0.5,2026-12-25,yfinance
-EQIX,"Equinix, Inc.",Real Estate,106210500608.0,26411000000.0,0.27602,0.5,2026-12-25,yfinance
-SPG,"Simon Property Group, Inc.",Real Estate,84647813120.0,29148864000.0,0.195756,0.5,2026-12-25,yfinance
-O,Realty Income Corporation,Real Estate,57153974272.0,31964157000.0,0.169399,0.5,2026-12-25,yfinance
-WELL,Welltower Inc.,Real Estate,195734437888.0,21163221000.0,0.232061,0.5,2026-12-25,yfinance
-DLR,"Digital Realty Trust, Inc.",Real Estate,67238653952.0,20687049000.0,0.295088,0.5,2026-12-25,yfinance
-PSA,Public Storage,Real Estate,61131440128.0,12192033000.0,0.230565,0.5,2026-12-25,yfinance
-EXR,Extra Space Storage Inc.,Real Estate,34714656768.0,14171522000.0,0.219574,0.5,2026-12-25,yfinance
-VICI,VICI Properties Inc.,Real Estate,26525151232.0,17825748000.0,0.198349,0.5,2026-12-25,yfinance
-WPC,W. P. Carey Inc.,Real Estate,15261458432.0,8783517000.0,0.179828,0.5,2026-12-25,yfinance
-NNN,"NNN REIT, Inc.",Real Estate,8081893376.0,4993904000.0,0.171308,0.5,2026-12-25,yfinance
-ARE,"Alexandria Real Estate Equities, Inc.",Real Estate,6994291200.0,13251024000.0,0.44518,0.5,2026-12-25,yfinance
-BXP,"BXP, Inc.",Real Estate,11533937664.0,17325688000.0,0.287479,0.5,2026-12-25,yfinance
-KIM,Kimco Realty Corporation,Real Estate,16638795776.0,8590027000.0,0.179426,0.5,2026-12-25,yfinance
-UAL,"United Airlines Holdings, Inc.",Industrials,35182813184.0,34294000000.0,0.504459,0.4,2026-12-25,yfinance
-DAL,"Delta Air Lines, Inc.",Industrials,55429120000.0,18835000000.0,0.397524,0.4,2026-12-25,yfinance
-ALK,"Alaska Air Group, Inc.",Industrials,4195282176.0,7519000000.0,0.550712,0.4,2026-12-25,yfinance
-NCLH,Norwegian Cruise Line Holdings Ltd.,Consumer Cyclical,8473632768.0,15086503000.0,0.554676,0.4,2026-12-25,yfinance
-RCL,Royal Caribbean Cruises Ltd.,Consumer Cyclical,82766200832.0,23170000000.0,0.47102,0.4,2026-12-25,yfinance
-HLT,Hilton Worldwide Holdings Inc.,Consumer Cyclical,79496355840.0,13972000000.0,0.235348,0.4,2026-12-25,yfinance
-MAR,"Marriott International, Inc.",Consumer Cyclical,103890149376.0,17678000000.0,0.263077,0.4,2026-12-25,yfinance
-H,Hyatt Hotels Corporation,Consumer Cyclical,16786868224.0,4648000000.0,0.335577,0.4,2026-12-25,yfinance
-T,AT&T Inc.,Communication Services,164639424512.0,178147000000.0,0.294417,0.4,2026-12-25,yfinance
-VZ,Verizon Communications Inc.,Communication Services,212576452608.0,188968000000.0,0.268863,0.4,2026-12-25,yfinance
-TMUS,"T-Mobile US, Inc.",Communication Services,183137632256.0,118040000000.0,0.36175,0.4,2026-12-25,yfinance
-LUMN,"Lumen Technologies, Inc.",Communication Services,5387197952.0,13475000000.0,0.744223,0.4,2026-12-25,yfinance
-DIS,The Walt Disney Company,Communication Services,232753217536.0,47318000000.0,0.266584,0.4,2026-12-25,yfinance
-NFLX,"Netflix, Inc.",Communication Services,269333905408.0,15132394000.0,0.358415,0.4,2026-12-25,yfinance
-WBD,"Warner Bros. Discovery, Inc.",Communication Services,77595885568.0,32023000000.0,0.264639,0.4,2026-10-07,cached — fetch failed 2026-12-25
-FOX,Fox Corporation,Communication Services,27910598656.0,7579000000.0,0.357695,0.4,2026-12-25,yfinance
-CMCSA,Comcast Corporation,Communication Services,97155530752.0,87366000000.0,0.339056,0.4,2026-12-25,yfinance
-CHTR,"Charter Communications, Inc.",Communication Services,33029640192.0,109928000000.0,0.600422,0.4,2026-12-25,yfinance
-EA,Electronic Arts Inc.,Communication Services,52925640704.0,1548000000.0,0.174459,0.4,2026-08-14,cached — fetch failed 2026-12-25
-TTWO,"Take-Two Interactive Software, Inc.",Communication Services,39548850176.0,2911400000.0,0.390897,0.4,2026-12-25,yfinance
-LYV,"Live Nation Entertainment, Inc.",Communication Services,46550069248.0,11905176000.0,0.279775,0.4,2026-12-25,yfinance
-LIN,Linde plc,Basic Materials,233329328128.0,26702000000.0,0.190357,0.45,2026-12-25,yfinance
-APD,"Air Products and Chemicals, Inc.",Basic Materials,65953112064.0,18295200000.0,0.234404,0.45,2026-12-25,yfinance
-ECL,Ecolab Inc.,Basic Materials,86053126144.0,13939400000.0,0.219007,0.45,2026-12-25,yfinance
-DD,"DuPont de Nemours, Inc.",Basic Materials,20127684608.0,3094000000.0,0.31044,0.45,2026-12-25,yfinance
-DOW,Dow Inc.,Basic Materials,18864361472.0,18908000000.0,0.411544,0.45,2026-12-25,yfinance
-LYB,LyondellBasell Industries N.V.,Basic Materials,15234418688.0,13568000000.0,0.426507,0.45,2026-12-25,yfinance
-PPG,"PPG Industries, Inc.",Basic Materials,25840883712.0,7463000000.0,0.318266,0.45,2026-12-25,yfinance
-SHW,The Sherwin-Williams Company,Basic Materials,83789987840.0,13981800000.0,0.298988,0.45,2026-12-25,yfinance
-NEM,Newmont Corporation,Basic Materials,112949911552.0,5584000000.0,0.497459,0.45,2026-12-25,yfinance
-FCX,Freeport-McMoRan Inc.,Basic Materials,73440026624.0,10356000000.0,0.513637,0.45,2026-12-25,yfinance
-NUE,Nucor Corporation,Basic Materials,62030606336.0,7093000000.0,0.342516,0.45,2026-12-25,yfinance
-STLD,"Steel Dynamics, Inc.",Basic Materials,31680366592.0,4203893000.0,0.385989,0.45,2026-12-25,yfinance
-CLF,Cleveland-Cliffs Inc.,Basic Materials,7788484608.0,7645000000.0,0.682293,0.45,2026-12-25,yfinance
-AA,Alcoa Corporation,Basic Materials,9473879040.0,4822000000.0,0.523092,0.45,2026-12-25,yfinance
-CF,"CF Industries Holdings, Inc.",Basic Materials,16196665344.0,3656000000.0,0.440884,0.45,2026-12-25,yfinance
-MOS,The Mosaic Company,Basic Materials,7127399936.0,6125000000.0,0.484021,0.45,2026-12-25,yfinance
-IFF,International Flavors & Fragrances Inc.,Basic Materials,19733338112.0,6794000000.0,0.352027,0.45,2026-12-25,yfinance
-ALB,Albemarle Corporation,Basic Materials,9760593920.0,1881352000.0,0.521607,0.45,2026-12-25,yfinance
-MP,MP Materials Corp.,Basic Materials,7408817152.0,936253000.0,0.693132,0.45,2026-12-25,yfinance
-BIIB,Biogen Inc.,Healthcare,45000908800.0,7801300000.0,0.382944,0.35,2026-12-25,yfinance
-REGN,"Regeneron Pharmaceuticals, Inc.",Healthcare,108569559040.0,2707000000.0,0.330082,0.35,2026-12-25,yfinance
-VRTX,Vertex Pharmaceuticals Incorporated,Healthcare,133211226112.0,6478400000.0,0.303058,0.35,2026-12-25,yfinance
-MRNA,"Moderna, Inc.",Healthcare,101503213568.0,4229000000.0,1.30436,0.35,2026-12-25,yfinance
-BNTX,BioNTech SE,Healthcare,20657375232.0,359800000.0,0.471379,0.35,2026-12-25,yfinance
-ALNY,"Alnylam Pharmaceuticals, Inc.",Healthcare,23037263872.0,1261993000.0,0.599696,0.35,2026-12-25,yfinance
-INCY,Incyte Corporation,Healthcare,23428507648.0,37412000.0,0.332582,0.35,2026-12-25,yfinance
-IONS,"Ionis Pharmaceuticals, Inc.",Healthcare,4491721216.0,1629186000.0,0.525397,0.35,2026-12-25,yfinance
-RARE,Ultragenyx Pharmaceutical Inc.,Healthcare,1912095488.0,36000000.0,0.973493,0.35,2026-12-25,yfinance
-FATE,"Fate Therapeutics, Inc.",Healthcare,113182000.0,74493000.0,0.928788,0.35,2026-12-25,yfinance
-TSM,Taiwan Semiconductor Manufacturing Company Limited,Technology,1805463060480.0,1065988362000.0,0.473995,0.35,2026-12-25,yfinance
-AVGO,Broadcom Inc.,Technology,1905840619520.0,59419000000.0,0.502264,0.35,2026-12-25,yfinance
-ASML,ASML Holding N.V.,Technology,518209568768.0,1963000000.0,0.508609,0.35,2026-12-25,yfinance
-MRVL,"Marvell Technology, Inc.",Technology,144434774016.0,5286100000.0,0.886373,0.35,2026-12-25,yfinance
-MPWR,"Monolithic Power Systems, Inc.",Technology,69995249664.0,21371000.0,0.668367,0.35,2026-12-25,yfinance
-ON,ON Semiconductor Corporation,Technology,26856734720.0,4485900000.0,0.688563,0.35,2026-12-25,yfinance
-WOLF,"Wolfspeed, Inc.",Technology,1440816768.0,1786600000.0,1.224392,0.35,2026-12-25,yfinance
-NXPI,NXP Semiconductors N.V.,Technology,67429212160.0,10978000000.0,0.522041,0.35,2026-12-25,yfinance
-STM,STMicroelectronics N.V.,Technology,39993987072.0,3427000000.0,0.66903,0.35,2026-12-25,yfinance
-SWKS,"Skyworks Solutions, Inc.",Technology,18421997568.0,2651200000.0,0.532393,0.35,2026-12-25,yfinance
-QRVO,"Qorvo, Inc.",Technology,10072263680.0,1549138000.0,0.39431,0.35,2026-10-06,cached — fetch failed 2026-12-25
-ENTG,"Entegris, Inc.",Technology,21992503296.0,3361000000.0,0.772202,0.35,2026-12-25,yfinance
-MKSI,MKS Inc.,Technology,12840451072.0,4015000000.0,0.670093,0.35,2026-12-25,yfinance
-SAP,SAP SE,Technology,236646498304.0,10588000000.0,0.406912,0.35,2026-12-25,yfinance
-INTU,Intuit Inc.,Technology,74933321728.0,7711000000.0,0.54202,0.35,2026-12-25,yfinance
-ADSK,"Autodesk, Inc.",Technology,45483360256.0,3705000000.0,0.418388,0.35,2026-12-25,yfinance
-PTC,PTC Inc.,Technology,21471518720.0,1796831000.0,0.450596,0.35,2026-12-25,yfinance
-PRGS,Progress Software Corporation,Technology,1236444288.0,1265033000.0,0.619313,0.35,2026-12-25,yfinance
-GWRE,"Guidewire Software, Inc.",Technology,10991618048.0,714987000.0,0.64162,0.35,2026-12-25,yfinance
-VEEV,Veeva Systems Inc.,Healthcare,44934942720.0,151695000.0,0.419213,0.35,2026-12-25,yfinance
-TTD,"The Trade Desk, Inc.",Communication Services,7249370112.0,581290000.0,0.620338,0.4,2026-12-25,yfinance
-ROKU,Roku Inc,Communication Services,23933745152.0,400479000.0,0.148218,0.4,2026-12-04,cached — fetch failed 2026-12-25
-ZM,"Zoom Communications, Inc.",Technology,25608212480.0,60272000.0,0.471894,0.35,2026-12-25,yfinance
-DOCN,"DigitalOcean Holdings, Inc.",Technology,9772495872.0,2051840000.0,0.911489,0.35,2026-12-25,yfinance
-BOX,"Box, Inc.",Technology,6359203328.0,525358000.0,0.394134,0.35,2026-12-25,yfinance
-DELL,Dell Technologies Inc.,Technology,230526074880.0,34466000000.0,0.843629,0.35,2026-12-25,yfinance
-HPQ,HP Inc.,Technology,29178697728.0,10339000000.0,0.484578,0.35,2026-12-25,yfinance
-HPE,Hewlett Packard Enterprise Company,Technology,66887331840.0,20244000000.0,0.676607,0.35,2026-12-25,yfinance
-WDC,Western Digital Corporation,Technology,134670278656.0,789000000.0,0.867707,0.35,2026-12-25,yfinance
-STX,Seagate Technology Holdings plc,Technology,137973121024.0,2672000000.0,0.816823,0.35,2026-12-25,yfinance
-NTAP,"NetApp, Inc.",Technology,40297336832.0,2534000000.0,0.514645,0.35,2026-12-25,yfinance
-PSTG,Everpure Inc,Technology,22405251072.0,230961000.0,0.690577,0.35,2026-06-18,cached — fetch failed 2026-12-25
-SMCI,"Super Micro Computer, Inc.",Technology,18247413760.0,8688988000.0,0.994552,0.35,2026-12-25,yfinance
-VIAV,Viavi Solutions Inc.,Technology,8228554240.0,696600000.0,0.844701,0.35,2026-12-25,yfinance
-CIEN,Ciena Corporation,Technology,37897162752.0,3285877000.0,0.854394,0.35,2026-12-25,yfinance
-FFIV,"F5, Inc.",Technology,25626933248.0,245585000.0,0.46753,0.35,2026-12-25,yfinance
-AKAM,"Akamai Technologies, Inc.",Technology,17104136192.0,9448299000.0,0.640531,0.35,2026-12-25,yfinance
-LDOS,"Leidos Holdings, Inc.",Technology,17034120192.0,6564000000.0,0.371444,0.35,2026-12-25,yfinance
-SAIC,Science Applications International Corporation,Technology,6205391872.0,2705000000.0,0.392856,0.35,2026-12-25,yfinance
-BAH,Booz Allen Hamilton Holding Corporation,Industrials,12710644736.0,4708000000.0,0.430604,0.4,2026-12-25,yfinance
-CTSH,Cognizant Technology Solutions Corporation,Technology,27107926016.0,2132000000.0,0.444672,0.35,2026-12-25,yfinance
-ACN,Accenture plc,Technology,133150834688.0,13396990000.0,0.520446,0.35,2026-12-25,yfinance
-WIT,Wipro Limited,Technology,20283523072.0,221065000000.0,0.470856,0.35,2026-12-25,yfinance
-INFY,Infosys Limited,Technology,48324374528.0,890000000.0,0.416093,0.35,2026-12-25,yfinance
-WIX,Wix.com Ltd.,Technology,2542246656.0,2021411000.0,0.755625,0.35,2026-12-25,yfinance
-SHOP,Shopify Inc.,Technology,231561101312.0,188000000.0,0.613617,0.35,2026-12-25,yfinance
-PYPL,"PayPal Holdings, Inc.",Financial Services,47488733184.0,13472000000.0,0.437784,0.55,2026-12-25,yfinance
-AFRM,"Affirm Holdings, Inc.",Financial Services,23330940928.0,10449463000.0,0.572504,0.55,2026-12-25,yfinance
-SOFI,"SoFi Technologies, Inc.",Financial Services,17339146240.0,3979409000.0,0.540196,0.55,2026-12-25,yfinance
-NU,Nu Holdings Ltd.,Financial Services,64884740096.0,1967353000.0,0.496583,0.55,2026-12-25,yfinance
-MELI,"MercadoLibre, Inc.",Consumer Cyclical,77555965952.0,16154000000.0,0.420491,0.4,2026-12-25,yfinance
-SE,Sea Limited,Consumer Cyclical,47044935680.0,3355928000.0,0.511629,0.4,2026-12-25,yfinance
-GRAB,Grab Holdings Limited,Technology,11101750272.0,2070000000.0,0.392588,0.35,2026-12-25,yfinance
-BIDU,"Baidu, Inc.",Communication Services,21540280320.0,114603000000.0,0.468014,0.4,2026-12-25,yfinance
-JD,"JD.com, Inc.",Consumer Cyclical,36895657984.0,110537000000.0,0.317801,0.4,2026-12-25,yfinance
-PDD,PDD Holdings Inc.,Consumer Cyclical,128290717696.0,4780000000.0,0.355572,0.4,2026-12-25,yfinance
-BABA,Alibaba Group Holding Limited,Consumer Cyclical,212331167744.0,267209000000.0,0.414764,0.4,2026-12-25,yfinance
-TCOM,Trip.com Group Limited,Consumer Cyclical,27203266560.0,26964000000.0,0.371458,0.4,2026-12-25,yfinance
-NTES,"NetEase, Inc.",Communication Services,72042512384.0,11876923000.0,0.360747,0.4,2026-12-25,yfinance
-ALLY,Ally Financial Inc.,Financial Services,11475677184.0,24019000000.0,0.281238,0.55,2026-12-25,yfinance
-SLM,SLM Corporation,Financial Services,2837384704.0,6434652000.0,0.414061,0.55,2026-12-25,yfinance
-NAVI,"Navient Holdings, Inc.",Financial Services,578286656.0,43001000000.0,0.541681,0.55,2026-12-25,yfinance
-OMF,"OneMain Holdings, Inc.",Financial Services,6285088256.0,24074000000.0,0.286057,0.55,2026-12-25,yfinance
-CACC,Credit Acceptance Corporation,Financial Services,4692328448.0,6723700000.0,0.420695,0.55,2026-12-25,yfinance
-TREE,"LendingTree, Inc.",Financial Services,521601088.0,375833000.0,0.74245,0.55,2026-12-25,yfinance
-LC,LendingClub Corporation,Financial Services,2215891200.0,12481000.0,0.561334,0.55,2026-07-10,cached — fetch failed 2026-12-25
-LPLA,LPL Financial Holdings Inc.,Financial Services,19971692544.0,8022692000.0,0.406188,0.55,2026-12-25,yfinance
-RJF,"Raymond James Financial, Inc.",Financial Services,29601933312.0,4472000000.0,0.259204,0.55,2026-12-25,yfinance
-SF,Stifel Financial Corp.,Financial Services,9697408000.0,1503661000.0,0.272763,0.55,2026-12-25,yfinance
-HLI,"Houlihan Lokey, Inc.",Financial Services,8917911552.0,494000000.0,0.319843,0.55,2026-12-25,yfinance
-LAZ,"Lazard, Inc.",Financial Services,3706628864.0,2161007000.0,0.447522,0.55,2026-12-25,yfinance
-EVR,Evercore Inc.,Financial Services,10606127104.0,1218246000.0,0.404077,0.55,2026-12-25,yfinance
-PJT,PJT Partners Inc.,Financial Services,5170763776.0,429321000.0,0.345877,0.55,2026-12-25,yfinance
-MKTX,MarketAxess Holdings Inc.,Financial Services,5883405312.0,153089000.0,0.346228,0.55,2026-12-21,cached — fetch failed 2026-12-25
-CBOE,"Cboe Global Markets, Inc.",Financial Services,38953779200.0,1552300000.0,0.375287,0.55,2026-12-25,yfinance
-NDAQ,"Nasdaq, Inc.",Financial Services,63881760768.0,9216000000.0,0.294037,0.55,2026-12-25,yfinance
-IEX,IDEX Corporation,Industrials,16998447104.0,1778700000.0,0.236895,0.4,2026-12-25,yfinance
-BEN,Franklin Templeton Inc.,Financial Services,16087374848.0,18305400000.0,0.303125,0.55,2026-12-25,yfinance
-IVZ,Invesco Ltd.,Financial Services,12438668288.0,9200900000.0,0.365079,0.55,2026-12-25,yfinance
-TROW,"T. Rowe Price Group, Inc.",Financial Services,20291563520.0,418600000.0,0.259299,0.55,2026-12-25,yfinance
-WTW,Willis Towers Watson Public Limited Company,Financial Services,32800391168.0,7098000000.0,0.3221,0.55,2026-12-25,yfinance
-AFG,"American Financial Group, Inc.",Financial Services,12163710976.0,1821000000.0,0.177468,0.55,2026-12-25,yfinance
-RLI,RLI Corp.,Financial Services,5668122112.0,297044000.0,0.268888,0.55,2026-12-25,yfinance
-CINF,Cincinnati Financial Corporation,Financial Services,27716288512.0,875000000.0,0.210727,0.55,2026-12-25,yfinance
-HIG,"The Hartford Insurance Group, Inc.",Financial Services,34571202560.0,4375000000.0,0.202702,0.55,2026-12-25,yfinance
-L,Loews Corporation,Financial Services,21508675584.0,8938000000.0,0.160295,0.55,2026-12-25,yfinance
-MKL,Markel Group Inc.,Financial Services,23063236608.0,4359807000.0,0.191138,0.55,2026-12-25,yfinance
-WRB,W. R. Berkley Corporation,Financial Services,27811672064.0,2838940000.0,0.210789,0.55,2026-12-25,yfinance
-ERIE,Erie Indemnity Company,Financial Services,13283718144.0,54307000.0,0.383455,0.55,2026-12-25,yfinance
-RE,Everest Group Ltd.,Financial Services,18000000000.0,3500000000.0,0.225,0.55,2026-04-21,cached — fetch failed 2026-12-25
-RNR,RenaissanceRe Holdings Ltd.,Financial Services,13341106176.0,2331768000.0,0.23298,0.55,2026-12-25,yfinance
-DXCM,"DexCom, Inc.",Healthcare,30440253440.0,1392900000.0,0.41915,0.35,2026-12-25,yfinance
-PODD,Insulet Corporation,Healthcare,9982492672.0,962100000.0,0.470749,0.35,2026-12-25,yfinance
-ALGN,"Align Technology, Inc.",Healthcare,10377808896.0,146459000.0,0.402111,0.35,2026-12-25,yfinance
-TECH,Bio-Techne Corporation,Healthcare,11466051584.0,285555000.0,0.419342,0.35,2026-12-03,cached — fetch failed 2026-12-25
-XRAY,DENTSPLY SIRONA Inc.,Healthcare,1543617152.0,2287000000.0,0.502405,0.35,2026-12-25,yfinance
-HSIC,"Henry Schein, Inc.",Healthcare,9564900352.0,3891000000.0,0.253997,0.35,2026-12-25,yfinance
-PRGO,Perrigo Company plc,Healthcare,2329095424.0,3294100000.0,0.506718,0.35,2026-12-25,yfinance
-CVS,CVS Health Corporation,Healthcare,102908108800.0,75297000000.0,0.354683,0.35,2026-12-25,yfinance
-JAZZ,Jazz Pharmaceuticals plc,Healthcare,15420778496.0,5645000000.0,0.323316,0.35,2026-12-25,yfinance
-UTHR,United Therapeutics Corporation,Healthcare,23965528064.0,0.0,0.362802,0.35,2026-12-25,yfinance
-BMRN,BioMarin Pharmaceutical Inc.,Healthcare,12328670208.0,4190210000.0,0.320072,0.35,2026-12-25,yfinance
-SRPT,"Sarepta Therapeutics, Inc.",Healthcare,1500229504.0,1053027000.0,0.677516,0.35,2026-12-25,yfinance
-PCVX,"Vaxcyte, Inc.",Healthcare,7189984768.0,221835000.0,0.607437,0.35,2026-12-25,yfinance
-KRYS,"Krystal Biotech, Inc.",Healthcare,10460764160.0,8588000.0,0.410663,0.35,2026-12-25,yfinance
-SMMT,Summit Therapeutics Inc.,Healthcare,18082662400.0,19982000.0,1.050395,0.35,2026-12-25,yfinance
-LEGN,Legend Biotech Corporation,Healthcare,3274196992.0,167400000.0,0.785062,0.35,2026-12-25,yfinance
-CRVS,"Corvus Pharmaceuticals, Inc.",Healthcare,867150144.0,632000.0,1.196225,0.35,2026-12-25,yfinance
-PHAT,"Phathom Pharmaceuticals, Inc.",Healthcare,468239168.0,167957000.0,0.761358,0.35,2026-12-25,yfinance
-RCKT,"Rocket Pharmaceuticals, Inc.",Healthcare,250119024.0,55042000.0,0.691675,0.35,2026-12-25,yfinance
-ETSY,"Etsy, Inc.",Consumer Cyclical,6411131904.0,3079272000.0,0.497991,0.4,2026-12-25,yfinance
-W,Wayfair Inc.,Consumer Cyclical,13248842752.0,3436000000.0,0.671406,0.4,2026-12-25,yfinance
-CHWY,"Chewy, Inc.",Consumer Cyclical,10551383040.0,1118900000.0,0.550384,0.4,2026-12-25,yfinance
-PETS,"PetMed Express, Inc.",Healthcare,22155694.0,291000.0,0.577463,0.35,2026-12-25,yfinance
-PRTS,"CarParts.com, Inc.",Consumer Cyclical,49421624.0,49503000.0,0.749998,0.4,2026-12-25,yfinance
-AN,"AutoNation, Inc.",Consumer Cyclical,5728573952.0,11365900000.0,0.343846,0.4,2026-12-25,yfinance
-KMX,"CarMax, Inc.",Consumer Cyclical,8540262912.0,17871239000.0,0.490338,0.4,2026-12-25,yfinance
-PAG,"Penske Automotive Group, Inc.",Consumer Cyclical,14123838464.0,9250900000.0,0.263379,0.4,2026-12-25,yfinance
-LAD,"Lithia Motors, Inc.",Consumer Cyclical,6246536192.0,16876200000.0,0.406241,0.4,2026-12-25,yfinance
-GPC,Genuine Parts Company,Consumer Cyclical,16476209152.0,6824139000.0,0.346647,0.4,2026-12-25,yfinance
-AAP,"Advance Auto Parts, Inc.",Consumer Cyclical,2196144128.0,5183000000.0,0.57642,0.4,2026-12-25,yfinance
-AZO,"AutoZone, Inc.",Consumer Cyclical,48549580800.0,12862414000.0,0.315464,0.4,2026-12-25,yfinance
-ORLY,"O'Reilly Automotive, Inc.",Consumer Cyclical,71919706112.0,10296432000.0,0.264535,0.4,2026-12-25,yfinance
-BBY,"Best Buy Co., Inc.",Consumer Cyclical,19333492736.0,4133000000.0,0.395942,0.4,2026-12-25,yfinance
-PVH,PVH Corp.,Consumer Cyclical,3878377472.0,4162700000.0,0.47799,0.4,2026-12-25,yfinance
-RL,Ralph Lauren Corporation,Consumer Cyclical,22507112448.0,3002800000.0,0.361929,0.4,2026-12-25,yfinance
-VFC,V.F. Corporation,Consumer Cyclical,7018584576.0,5000814000.0,0.464779,0.4,2026-12-25,yfinance
-TPR,"Tapestry, Inc.",Consumer Cyclical,25521596416.0,4229000000.0,0.419816,0.4,2026-12-25,yfinance
-CPRI,Capri Holdings Limited,Consumer Cyclical,1428292864.0,1505000000.0,0.506979,0.4,2026-12-25,yfinance
-KSS,Kohl's Corporation,Consumer Cyclical,2439011584.0,6421000000.0,0.636316,0.4,2026-12-25,yfinance
-DDS,"Dillard's, Inc.",Consumer Cyclical,7040311296.0,456835000.0,0.440201,0.4,2026-12-25,yfinance
-BJ,"BJ's Wholesale Club Holdings, Inc.",Consumer Defensive,12194277376.0,2773323000.0,0.309105,0.35,2026-12-25,yfinance
-SFM,"Sprouts Farmers Market, Inc.",Consumer Defensive,4571049472.0,2235561000.0,0.512561,0.35,2026-12-25,yfinance
-GO,Grocery Outlet Holding Corp.,Consumer Defensive,1102715264.0,1822047000.0,0.57545,0.35,2026-12-25,yfinance
-CASY,"Casey's General Stores, Inc.",Consumer Cyclical,28911052800.0,2888148000.0,0.373536,0.4,2026-12-25,yfinance
-CHEF,"The Chefs' Warehouse, Inc.",Consumer Defensive,5149918208.0,945775000.0,0.382199,0.35,2026-12-25,yfinance
-CARR,Carrier Global Corporation,Industrials,41709805568.0,11876000000.0,0.363496,0.4,2026-12-25,yfinance
-TT,Trane Technologies plc,Industrials,86973685760.0,4217600000.0,0.313623,0.4,2026-12-25,yfinance
-JCI,Johnson Controls International plc,Industrials,85450432512.0,9277000000.0,0.347961,0.4,2026-12-25,yfinance
-OTIS,Otis Worldwide Corporation,Industrials,27159887872.0,8694000000.0,0.242585,0.4,2026-12-25,yfinance
-ALLE,Allegion plc,Industrials,15410584576.0,2032000000.0,0.300295,0.4,2026-12-25,yfinance
-MAS,Masco Corporation,Industrials,14962738176.0,3485000000.0,0.365934,0.4,2026-12-25,yfinance
-SWK,"Stanley Black & Decker, Inc.",Industrials,15192293376.0,4704700000.0,0.382001,0.4,2026-12-25,yfinance
-NVT,nVent Electric plc,Industrials,19643860992.0,2345900000.0,0.565378,0.4,2026-12-25,yfinance
-REXR,"Rexford Industrial Realty, Inc.",Real Estate,8172577792.0,2767195000.0,0.264066,0.5,2026-12-25,yfinance
-GNRC,Generac Holdings Inc.,Industrials,14130810880.0,1509972000.0,0.605451,0.4,2026-12-25,yfinance
-HUBB,Hubbell Incorporated,Industrials,23502082048.0,5306600000.0,0.343146,0.4,2026-12-25,yfinance
-ACHR,Archer Aviation Inc.,Industrials,2864899072.0,180700000.0,0.722599,0.4,2026-12-25,yfinance
-JOBY,"Joby Aviation, Inc.",Industrials,3659911936.0,748581000.0,0.699777,0.4,2026-12-25,yfinance
-SPCE,"Virgin Galactic Holdings, Inc.",Industrials,172917456.0,216340000.0,1.189213,0.4,2026-12-25,yfinance
-RKT,"Rocket Companies, Inc.",Financial Services,44384702464.0,13282000000.0,0.586908,0.55,2026-12-25,yfinance
-OPEN,Opendoor Technologies Inc.,Real Estate,1106984320.0,3070000000.0,0.824701,0.5,2026-12-25,yfinance
-Z,"Zillow Group, Inc.",Communication Services,6260453376.0,480000000.0,0.534598,0.4,2026-12-25,yfinance
-TRGP,Targa Resources Corp.,Energy,67882274816.0,19844500000.0,0.306029,0.45,2026-12-25,yfinance
-WES,"Western Midstream Partners, LP",Energy,17504047104.0,9235159000.0,0.22145,0.45,2026-12-25,yfinance
-AM,Antero Midstream Corporation,Energy,10254630912.0,3204377000.0,0.233284,0.45,2026-12-25,yfinance
-HESM,Hess Midstream LP,Energy,6434826752.0,3599000000.0,0.27358,0.45,2026-12-25,yfinance
-LNG,"Cheniere Energy, Inc.",Energy,64242552832.0,26301000000.0,0.324234,0.45,2026-12-25,yfinance
-ET,Energy Transfer LP,Energy,67610677248.0,70712000000.0,0.185762,0.45,2026-12-25,yfinance
-EPD,Enterprise Products Partners L.P.,Energy,82317606912.0,34214000000.0,0.196855,0.45,2026-12-25,yfinance
-PAA,"Plains All American Pipeline, L.P.",Energy,17436497920.0,10103000000.0,0.207806,0.45,2026-12-25,yfinance
-PAGP,"Plains GP Holdings, L.P.",Energy,6133095424.0,10103000000.0,0.193886,0.45,2026-12-25,yfinance
-KMI,"Kinder Morgan, Inc.",Energy,75875983360.0,32964000000.0,0.227333,0.45,2026-12-25,yfinance
-WMB,"The Williams Companies, Inc.",Energy,93527646208.0,33934000000.0,0.272995,0.45,2026-12-25,yfinance
-OKE,"ONEOK, Inc.",Energy,59829747712.0,28520000000.0,0.283512,0.45,2026-12-25,yfinance
-TALO,Talos Energy Inc.,Energy,2277978624.0,1409398000.0,0.502594,0.45,2026-12-25,yfinance
-SM,SM Energy Company,Energy,7024726528.0,6614000000.0,0.555916,0.45,2026-12-25,yfinance
-CRC,California Resources Corporation,Energy,3709348608.0,1359000000.0,0.359677,0.45,2026-12-25,yfinance
-FSLR,"First Solar, Inc.",Technology,16098527232.0,324974000.0,0.539678,0.35,2026-12-25,yfinance
-ENPH,"Enphase Energy, Inc.",Technology,2879158784.0,581850000.0,0.820603,0.35,2026-12-25,yfinance
-SEDG,"SolarEdge Technologies, Inc.",Technology,1274198400.0,403175000.0,0.95329,0.35,2026-12-25,yfinance
-RUN,Sunrun Inc.,Technology,1986497024.0,15337942000.0,0.811719,0.35,2026-12-25,yfinance
-ARRY,"Array Technologies, Inc.",Technology,595479744.0,759381000.0,0.856377,0.35,2026-12-25,yfinance
-BE,Bloom Energy Corporation,Industrials,62803394560.0,2783362000.0,1.109314,0.4,2026-12-25,yfinance
-PLUG,Plug Power Inc.,Industrials,1552747776.0,888483000.0,0.792991,0.4,2026-12-25,yfinance
-BLDP,Ballard Power Systems Inc.,Industrials,393842496.0,95046000.0,0.764964,0.4,2026-12-25,yfinance
-CHPT,"ChargePoint Holdings, Inc.",Consumer Cyclical,379134144.0,245314000.0,1.01146,0.4,2026-12-25,yfinance
-EVGO,"EVgo, Inc.",Consumer Cyclical,469247680.0,439120000.0,0.798206,0.4,2026-12-25,yfinance
-BLNK,Blink Energy Co.,Industrials,30637440.0,3825000.0,0.971371,0.4,2026-12-25,yfinance
-CEG,Constellation Energy Corporation,Utilities,98680684544.0,23387000000.0,0.5036,0.4,2026-12-25,yfinance
-EQR,Equity Residential,Real Estate,24609972224.0,8565500000.0,0.205004,0.5,2026-08-25,cached — fetch failed 2026-12-25
-AVB,AvalonBay Communities Inc,Real Estate,26283393024.0,9187224000.0,0.234928,0.5,2026-09-24,cached — fetch failed 2026-12-25
-SMPL,The Simply Good Foods Company,Consumer Defensive,1171916544.0,355586000.0,0.541104,0.35,2026-12-25,yfinance
-PR,Permian Resources Corporation,Energy,17353238528.0,3223601000.0,0.360259,0.45,2026-12-25,yfinance
-CHRD,Chord Energy Corporation,Energy,6723419136.0,1664747000.0,0.416349,0.45,2026-12-25,yfinance
-MTDR,Matador Resources Company,Energy,5611961344.0,5101829000.0,0.437225,0.45,2026-12-25,yfinance
-SIRI,Sirius XM Holdings Inc.,Communication Services,11326142464.0,9316000000.0,0.320695,0.4,2026-12-25,yfinance
-ALKS,Alkermes plc,Healthcare,11250513920.0,1571081000.0,0.468628,0.35,2026-12-25,yfinance
-MNDY,monday.com Ltd.,Technology,2856884992.0,192961000.0,0.671692,0.35,2026-12-25,yfinance
-NTRA,"Natera, Inc.",Healthcare,45515472896.0,238844000.0,0.554803,0.35,2026-12-25,yfinance
-CQP,"Cheniere Energy Partners, L.P.",Energy,30001895424.0,14395000000.0,0.31952,0.45,2026-12-25,yfinance
-GAP,"The Gap, Inc.",Consumer Cyclical,6744022016.0,5720000000.0,0.491161,0.4,2026-12-25,yfinance
-FBIN,"Fortune Brands Innovations, Inc.",Industrials,5403674624.0,2563300000.0,0.479845,0.4,2026-12-25,yfinance
-FISV,"Fiserv, Inc.",Unknown,26948216832.0,27274000000.0,0.420731,0.4,2026-12-25,yfinance
-XYZ,"Block, Inc.",Technology,44946206720.0,7535432000.0,0.475846,0.35,2026-12-25,yfinance
-VTRS,Viatris Inc.,Healthcare,22447585280.0,13582000000.0,0.313561,0.35,2026-12-25,yfinance
+AAPL,Apple Inc.,Technology,4995872194560.0,80111000000.0,0.255066,0.35,2026-12-28,yfinance
+MSFT,Microsoft Corporation,Technology,3446942466048.0,57200000000.0,0.349606,0.35,2026-12-28,yfinance
+JPM,JPMorgan Chase & Co.,Financial Services,826638139392.0,531499000000.0,0.227699,0.55,2026-12-28,yfinance
+JNJ,Johnson & Johnson,Healthcare,623902654464.0,44651000000.0,0.216018,0.35,2026-12-28,yfinance
+PG,The Procter & Gamble Company,Consumer Defensive,407813914624.0,38925000000.0,0.204082,0.35,2026-12-28,yfinance
+F,Ford Motor Company,Consumer Cyclical,49719554048.0,165433000000.0,0.378296,0.4,2026-12-28,yfinance
+M,"Macy's, Inc.",Consumer Cyclical,4676248064.0,5089000000.0,0.459661,0.4,2026-12-28,yfinance
+CCL,Carnival Corporation Ltd.,Consumer Cyclical,39963226112.0,25162000000.0,0.485504,0.4,2026-12-28,yfinance
+AAL,American Airlines Group Inc.,Industrials,8054657024.0,37207000000.0,0.485929,0.4,2026-12-28,yfinance
+AMC,"AMC Entertainment Holdings, Inc.",Communication Services,3494546944.0,7560000000.0,0.867432,0.4,2026-12-28,yfinance
+C,Citigroup Inc.,Financial Services,184753930240.0,407303000000.0,0.304058,0.55,2026-12-28,yfinance
+BAC,Bank of America Corporation,Financial Services,325482840064.0,380917000000.0,0.230403,0.55,2026-12-28,yfinance
+GS,"The Goldman Sachs Group, Inc.",Financial Services,235480875008.0,480188000000.0,0.340581,0.55,2026-12-28,yfinance
+MS,Morgan Stanley,Financial Services,262622625792.0,416503000000.0,0.3069,0.55,2026-12-28,yfinance
+WFC,Wells Fargo & Company,Financial Services,238857240576.0,221043000000.0,0.265464,0.55,2026-12-28,yfinance
+GOOGL,Alphabet Inc.,Communication Services,3539073499136.0,141917000000.0,0.351604,0.4,2026-12-28,yfinance
+AMZN,"Amazon.com, Inc.",Consumer Cyclical,2962367184896.0,271949000000.0,0.346114,0.4,2026-12-28,yfinance
+META,"Meta Platforms, Inc.",Communication Services,1860099899392.0,114842000000.0,0.434781,0.4,2026-12-28,yfinance
+NVDA,NVIDIA Corporation,Technology,3349439840256.0,38351000000.0,0.531822,0.35,2026-12-28,yfinance
+TSLA,"Tesla, Inc.",Consumer Cyclical,1510507020288.0,16445000000.0,0.488481,0.4,2026-12-28,yfinance
+ORCL,Oracle Corporation,Technology,364563890176.0,155931000000.0,0.616599,0.35,2026-12-28,yfinance
+CRM,"Salesforce, Inc.",Technology,123467563008.0,41743000000.0,0.480008,0.35,2026-12-28,yfinance
+ADBE,Adobe Inc.,Technology,81113169920.0,6762000000.0,0.425865,0.35,2026-12-28,yfinance
+INTC,Intel Corporation,Technology,301998276608.0,50134000000.0,0.885987,0.35,2026-12-28,yfinance
+AMD,"Advanced Micro Devices, Inc.",Technology,779345592320.0,8916000000.0,0.786308,0.35,2026-12-28,yfinance
+QCOM,QUALCOMM Incorporated,Technology,173928497152.0,15112000000.0,0.587422,0.35,2026-12-28,yfinance
+TXN,Texas Instruments Incorporated,Technology,266345775104.0,13555000000.0,0.49232,0.35,2026-12-28,yfinance
+CSCO,"Cisco Systems, Inc.",Technology,522256121856.0,29799000000.0,0.400436,0.35,2026-12-28,yfinance
+IBM,International Business Machines Corporation,Technology,267658231808.0,67140000000.0,0.521712,0.35,2026-12-28,yfinance
+NOW,"ServiceNow, Inc.",Technology,82628575232.0,8415000000.0,0.671151,0.35,2026-12-28,yfinance
+AMAT,"Applied Materials, Inc.",Technology,235587272704.0,7346000000.0,0.686959,0.35,2026-12-28,yfinance
+MU,"Micron Technology, Inc.",Technology,836882595840.0,5179000000.0,0.883006,0.35,2026-12-28,yfinance
+LRCX,Lam Research Corporation,Technology,227311632384.0,3735444000.0,0.734091,0.35,2026-12-28,yfinance
+KLAC,KLA Corporation,Technology,180662255616.0,5992644000.0,0.695174,0.35,2026-12-28,yfinance
+SNPS,"Synopsys, Inc.",Technology,79683420160.0,10841789000.0,0.486838,0.35,2026-12-28,yfinance
+CDNS,"Cadence Design Systems, Inc.",Technology,75723120640.0,2812517000.0,0.470324,0.35,2026-12-28,yfinance
+PANW,"Palo Alto Networks, Inc.",Technology,408628133888.0,2641000000.0,0.550778,0.35,2026-12-28,yfinance
+CRWD,"CrowdStrike Holdings, Inc.",Technology,264172797952.0,820179000.0,0.611689,0.35,2026-12-28,yfinance
+FTNT,"Fortinet, Inc.",Technology,147650936832.0,497100000.0,0.534988,0.35,2026-12-28,yfinance
+NET,"Cloudflare, Inc.",Technology,139158339584.0,4707458000.0,0.731427,0.35,2026-12-28,yfinance
+DDOG,"Datadog, Inc.",Technology,69977268224.0,1307234000.0,0.72573,0.35,2026-12-28,yfinance
+ZS,"Zscaler, Inc.",Technology,47077855232.0,1855824000.0,0.754967,0.35,2026-12-28,yfinance
+TEAM,Atlassian Corporation,Technology,32150040576.0,1226968000.0,0.782557,0.35,2026-12-28,yfinance
+HUBS,"HubSpot, Inc.",Technology,7716648960.0,224036000.0,0.755762,0.35,2026-12-28,yfinance
+WDAY,"Workday, Inc.",Technology,39767420928.0,3772000000.0,0.536587,0.35,2026-12-28,yfinance
+SNOW,Snowflake Inc.,Technology,106290077696.0,2763815000.0,0.647861,0.35,2026-12-28,yfinance
+PLTR,Palantir Technologies Inc.,Technology,496946806784.0,225267000.0,0.602381,0.35,2026-12-28,yfinance
+APP,AppLovin Corporation,Communication Services,166532415488.0,3516136000.0,0.813647,0.4,2026-12-28,yfinance
+UBER,"Uber Technologies, Inc.",Technology,123892162560.0,17737000000.0,0.34237,0.35,2026-12-28,yfinance
+LYFT,"Lyft, Inc.",Technology,6036514816.0,1261027000.0,0.474833,0.35,2026-12-28,yfinance
+ABNB,"Airbnb, Inc.",Consumer Cyclical,108696592384.0,2406000000.0,0.386448,0.4,2026-12-28,yfinance
+DASH,"DoorDash, Inc.",Consumer Cyclical,76361334784.0,3298000000.0,0.47497,0.4,2026-12-28,yfinance
+SPOT,Spotify Technology S.A.,Communication Services,127429894144.0,452000000.0,0.467233,0.4,2026-12-28,yfinance
+RBLX,Roblox Corporation,Communication Services,55779119104.0,1910000000.0,0.763374,0.4,2026-12-28,yfinance
+U,Unity Software Inc.,Technology,23943938048.0,2238445000.0,0.74098,0.35,2026-12-28,yfinance
+HOOD,"Robinhood Markets, Inc.",Financial Services,67293716480.0,22140000000.0,0.709325,0.55,2026-12-28,yfinance
+COIN,"Coinbase Global, Inc.",Financial Services,26005063680.0,6885686000.0,0.744068,0.55,2026-12-28,yfinance
+MSTR,Strategy Inc,Technology,27706286080.0,6776227000.0,0.858792,0.35,2026-12-28,yfinance
+BRK-B,Berkshire Hathaway Inc.,Financial Services,1254316179456.0,130783000000.0,0.151636,0.55,2026-12-28,yfinance
+V,Visa Inc.,Financial Services,835672080384.0,22071000000.0,0.228213,0.55,2026-12-28,yfinance
+MA,Mastercard Incorporated,Financial Services,596424589312.0,23938000000.0,0.234889,0.55,2026-12-28,yfinance
+AXP,American Express Company,Financial Services,205732052992.0,59953000000.0,0.262392,0.55,2026-12-28,yfinance
+BLK,"BlackRock, Inc.",Financial Services,175841951744.0,14985000000.0,0.286815,0.55,2026-12-28,yfinance
+SCHW,The Charles Schwab Corporation,Financial Services,164419502080.0,40698000000.0,0.263989,0.55,2026-12-28,yfinance
+USB,U.S. Bancorp,Financial Services,83262889984.0,73040000000.0,0.229015,0.55,2026-12-28,yfinance
+PNC,"The PNC Financial Services Group, Inc.",Financial Services,80470548480.0,79757000000.0,0.218852,0.55,2026-12-28,yfinance
+TFC,Truist Financial Corporation,Financial Services,51289309184.0,65788000000.0,0.247509,0.55,2026-12-28,yfinance
+COF,Capital One Financial Corporation,Financial Services,102823141376.0,49162000000.0,0.312029,0.55,2026-12-28,yfinance
+SYF,Synchrony Financial,Financial Services,19836489728.0,17025000000.0,0.315079,0.55,2026-12-28,yfinance
+AIG,"American International Group, Inc.",Financial Services,40347504640.0,10410000000.0,0.23496,0.55,2026-12-28,yfinance
+MET,"MetLife, Inc.",Financial Services,58055479296.0,21675000000.0,0.255813,0.55,2026-12-28,yfinance
+PRU,"Prudential Financial, Inc.",Financial Services,38258221056.0,25404000000.0,0.251231,0.55,2026-12-28,yfinance
+ALL,The Allstate Corporation,Financial Services,65519677440.0,7494000000.0,0.263912,0.55,2026-12-28,yfinance
+TRV,"The Travelers Companies, Inc.",Financial Services,79347032064.0,9813000000.0,0.214436,0.55,2026-12-28,yfinance
+PGR,The Progressive Corporation,Financial Services,133515042816.0,8389000000.0,0.267261,0.55,2026-12-28,yfinance
+CB,Chubb Limited,Financial Services,139462737920.0,18777000000.0,0.197433,0.55,2026-12-28,yfinance
+MMC,Marsh & McLennan Companies,Financial Services,98000000000.0,12000000000.0,0.195,0.55,2026-04-21,cached — fetch failed 2026-12-28
+AON,Aon plc,Financial Services,70183714816.0,28948000000.0,0.298598,0.55,2026-12-28,yfinance
+ICE,"Intercontinental Exchange, Inc.",Financial Services,101924601856.0,23989000000.0,0.26282,0.55,2026-12-28,yfinance
+CME,CME Group Inc.,Financial Services,115344195584.0,3425100000.0,0.249088,0.55,2026-12-28,yfinance
+SPGI,S&P Global Inc.,Financial Services,136641495040.0,13465000000.0,0.320659,0.55,2026-12-28,yfinance
+MCO,Moody's Corporation,Financial Services,83756720128.0,7492000000.0,0.296719,0.55,2026-12-28,yfinance
+MSCI,MSCI Inc.,Financial Services,46720245760.0,6866100000.0,0.308333,0.55,2026-12-28,yfinance
+FIS,"Fidelity National Information Services, Inc.",Technology,12971808768.0,20846000000.0,0.460238,0.35,2026-12-28,yfinance
+GPN,Global Payments Inc.,Industrials,24017022976.0,23704090000.0,0.451916,0.4,2026-12-28,yfinance
+WEX,WEX Inc.,Technology,5968439808.0,5321100000.0,0.422621,0.35,2026-12-28,yfinance
+UNH,UnitedHealth Group Incorporated,Healthcare,315467169792.0,74331000000.0,0.377915,0.35,2026-12-28,yfinance
+LLY,Eli Lilly and Company,Healthcare,1202492407808.0,49503000000.0,0.348924,0.35,2026-12-28,yfinance
+ABBV,AbbVie Inc.,Healthcare,520527642624.0,80903000000.0,0.251985,0.35,2026-12-28,yfinance
+MRK,"Merck & Co., Inc.",Healthcare,340105297920.0,53777000000.0,0.292356,0.35,2026-12-28,yfinance
+PFE,Pfizer Inc.,Healthcare,152307499008.0,62671000000.0,0.216878,0.35,2026-12-28,yfinance
+TMO,Thermo Fisher Scientific Inc.,Healthcare,269876346880.0,41370000000.0,0.311421,0.35,2026-12-28,yfinance
+ABT,Abbott Laboratories,Healthcare,186850525184.0,31159000000.0,0.28838,0.35,2026-12-28,yfinance
+DHR,Danaher Corporation,Healthcare,168597651456.0,26482000000.0,0.312666,0.35,2026-12-28,yfinance
+BMY,Bristol-Myers Squibb Company,Healthcare,115736141824.0,44810000000.0,0.289002,0.35,2026-12-28,yfinance
+AMGN,Amgen Inc.,Healthcare,257998553088.0,54007000000.0,0.293004,0.35,2026-12-28,yfinance
+GILD,"Gilead Sciences, Inc.",Healthcare,204786581504.0,26231000000.0,0.278888,0.35,2026-12-28,yfinance
+ISRG,"Intuitive Surgical, Inc.",Healthcare,151240654848.0,0.0,0.369012,0.35,2026-12-28,yfinance
+SYK,Stryker Corporation,Healthcare,114094997504.0,14930000000.0,0.334601,0.35,2026-12-28,yfinance
+BSX,Boston Scientific Corporation,Healthcare,68212215808.0,11953000000.0,0.415712,0.35,2026-12-28,yfinance
+HCA,"HCA Healthcare, Inc.",Healthcare,107986976768.0,52426000000.0,0.336508,0.35,2026-12-28,yfinance
+ELV,"Elevance Health, Inc.",Healthcare,83779985408.0,30757000000.0,0.364285,0.35,2026-12-28,yfinance
+CI,The Cigna Group,Healthcare,69696430080.0,31142000000.0,0.272255,0.35,2026-12-28,yfinance
+HUM,Humana Inc.,Healthcare,52485120000.0,12504000000.0,0.487927,0.35,2026-12-28,yfinance
+CNC,Centene Corporation,Healthcare,31590289408.0,15542000000.0,0.472262,0.35,2026-12-28,yfinance
+MOH,"Molina Healthcare, Inc.",Healthcare,11941532672.0,3950000000.0,0.545572,0.35,2026-12-28,yfinance
+ZBH,"Zimmer Biomet Holdings, Inc.",Healthcare,20184872960.0,7504200000.0,0.327145,0.35,2026-12-28,yfinance
+BAX,Baxter International Inc.,Healthcare,13670925312.0,8807000000.0,0.424297,0.35,2026-12-28,yfinance
+BDX,"Becton, Dickinson and Company",Healthcare,57990672384.0,16808000000.0,0.26178,0.35,2026-12-28,yfinance
+EW,Edwards Lifesciences Corporation,Healthcare,60843626496.0,704500000.0,0.253787,0.35,2026-12-28,yfinance
+HOLX,"Hologic, Inc.",Healthcare,16968846336.0,2520300000.0,0.161398,0.35,2026-06-09,cached — fetch failed 2026-12-28
+IDXX,"IDEXX Laboratories, Inc.",Healthcare,57686515712.0,972963000.0,0.353438,0.35,2026-12-28,yfinance
+IQV,IQVIA Holdings Inc.,Healthcare,45647126528.0,16314000000.0,0.410793,0.35,2026-12-28,yfinance
+MCK,McKesson Corporation,Healthcare,126480408576.0,11161000000.0,0.310664,0.35,2026-12-28,yfinance
+COR,"Cencora, Inc.",Healthcare,69592375296.0,11723241000.0,0.330166,0.35,2026-12-28,yfinance
+CAH,"Cardinal Health, Inc.",Healthcare,64758710272.0,8815000000.0,0.265175,0.35,2026-12-28,yfinance
+WMT,Walmart Inc.,Consumer Defensive,987987509248.0,73755000000.0,0.2619,0.35,2026-12-28,yfinance
+COST,Costco Wholesale Corporation,Consumer Defensive,468557987840.0,8576000000.0,0.203651,0.35,2026-12-28,yfinance
+HD,"The Home Depot, Inc.",Consumer Cyclical,331281956864.0,61971000000.0,0.268338,0.4,2026-12-28,yfinance
+LOW,"Lowe's Companies, Inc.",Consumer Cyclical,123562393600.0,42023000000.0,0.296877,0.4,2026-12-28,yfinance
+TGT,Target Corporation,Consumer Defensive,73765322752.0,18689000000.0,0.318987,0.35,2026-12-28,yfinance
+MCD,McDonald's Corporation,Consumer Cyclical,203436392448.0,54535000000.0,0.206021,0.4,2026-12-28,yfinance
+SBUX,Starbucks Corporation,Consumer Cyclical,123381620736.0,22413600000.0,0.271526,0.4,2026-12-28,yfinance
+NKE,"NIKE, Inc.",Consumer Cyclical,49794977792.0,11072000000.0,0.371488,0.4,2026-12-28,yfinance
+TJX,"The TJX Companies, Inc.",Consumer Cyclical,154022526976.0,14317000000.0,0.251614,0.4,2026-12-28,yfinance
+BKNG,Booking Holdings Inc.,Consumer Cyclical,112908730368.0,20576000000.0,0.393617,0.4,2026-12-28,yfinance
+EXPE,"Expedia Group, Inc.",Consumer Cyclical,27583940608.0,5686000000.0,0.518525,0.4,2026-12-28,yfinance
+YUM,"Yum! Brands, Inc.",Consumer Cyclical,45072822272.0,11600000000.0,0.241509,0.4,2026-12-28,yfinance
+QSR,Restaurant Brands International Inc.,Consumer Cyclical,36893204480.0,15692000000.0,0.24843,0.4,2026-12-28,yfinance
+DPZ,"Domino's Pizza, Inc.",Consumer Cyclical,12553792512.0,5121823000.0,0.316466,0.4,2026-12-28,yfinance
+DKNG,DraftKings Inc.,Consumer Cyclical,8834701312.0,2283207000.0,0.582719,0.4,2026-12-28,yfinance
+LVS,Las Vegas Sands Corp.,Consumer Cyclical,21922574336.0,15444000000.0,0.33661,0.4,2026-12-28,yfinance
+WYNN,"Wynn Resorts, Limited",Consumer Cyclical,8256430080.0,12355514000.0,0.331254,0.4,2026-12-28,yfinance
+CZR,"Caesars Entertainment, Inc.",Consumer Cyclical,6068356608.0,24746000000.0,0.368894,0.4,2026-12-28,yfinance
+MGM,MGM Resorts International,Consumer Cyclical,8383503872.0,29418737000.0,0.392661,0.4,2026-12-28,yfinance
+KO,The Coca-Cola Company,Consumer Defensive,408745246720.0,41619000000.0,0.189449,0.35,2026-12-28,yfinance
+PEP,"PepsiCo, Inc.",Consumer Defensive,194095202304.0,51881000000.0,0.223103,0.35,2026-12-28,yfinance
+MDLZ,"Mondelez International, Inc.",Consumer Defensive,81412399104.0,22334000000.0,0.238,0.35,2026-12-28,yfinance
+GIS,"General Mills, Inc.",Consumer Defensive,16806514688.0,13615600000.0,0.31678,0.35,2026-12-28,yfinance
+CAG,"Conagra Brands, Inc.",Consumer Defensive,6554860032.0,7760100000.0,0.338804,0.35,2026-12-28,yfinance
+SJM,The J. M. Smucker Company,Consumer Defensive,14005814272.0,6897100000.0,0.290753,0.35,2026-12-28,yfinance
+HRL,Hormel Foods Corporation,Consumer Defensive,10377416704.0,2855123000.0,0.323241,0.35,2026-12-28,yfinance
+TSN,"Tyson Foods, Inc.",Consumer Defensive,22048706560.0,7750000000.0,0.270482,0.35,2026-12-28,yfinance
+MKC,"McCormick & Company, Incorporated",Consumer Defensive,12912404480.0,5018200000.0,0.331024,0.35,2026-12-28,yfinance
+CLX,The Clorox Company,Consumer Defensive,12684737536.0,5594000000.0,0.333998,0.35,2026-12-28,yfinance
+CL,Colgate-Palmolive Company,Consumer Defensive,76590587904.0,7716000000.0,0.23153,0.35,2026-12-28,yfinance
+KMB,Kimberly-Clark Corporation,Consumer Defensive,63466299392.0,6491000000.0,0.258485,0.35,2026-12-28,yfinance
+CHD,"Church & Dwight Co., Inc.",Consumer Defensive,26002470912.0,2206900000.0,0.218778,0.35,2026-12-28,yfinance
+EL,The Estée Lauder Companies Inc.,Consumer Defensive,37171482624.0,9200000000.0,0.487325,0.35,2026-12-28,yfinance
+ULTA,"Ulta Beauty, Inc.",Consumer Cyclical,25528846336.0,2524031000.0,0.351833,0.4,2026-12-28,yfinance
+XOM,ExxonMobil Holdings Corporation,Energy,655235350528.0,34250000000.0,0.281267,0.45,2026-12-28,yfinance
+CVX,Chevron Corporation,Energy,412670656512.0,33534000000.0,0.257345,0.45,2026-12-28,yfinance
+COP,ConocoPhillips,Energy,162257764352.0,23262000000.0,0.31655,0.45,2026-12-28,yfinance
+SLB,SLB N.V.,Energy,69609553920.0,12800000000.0,0.375845,0.45,2026-12-28,yfinance
+EOG,"EOG Resources, Inc.",Energy,76994904064.0,8262000000.0,0.308664,0.45,2026-12-28,yfinance
+MPC,Marathon Petroleum Corporation,Energy,99347628032.0,34454000000.0,0.381293,0.45,2026-12-28,yfinance
+PSX,Phillips 66,Energy,99047170048.0,18530000000.0,0.331102,0.45,2026-12-28,yfinance
+VLO,Valero Energy Corporation,Energy,101564850176.0,11001000000.0,0.398899,0.45,2026-12-28,yfinance
+OXY,Occidental Petroleum Corporation,Energy,52894433280.0,12617000000.0,0.360866,0.45,2026-12-28,yfinance
+HAL,Halliburton Company,Energy,25727764480.0,8198000000.0,0.349268,0.45,2026-12-28,yfinance
+DVN,Devon Energy Corporation,Energy,49560477696.0,11040000000.0,0.363576,0.45,2026-12-28,yfinance
+FANG,"Diamondback Energy, Inc.",Energy,51771891712.0,13230000000.0,0.340987,0.45,2026-12-28,yfinance
+BKR,Baker Hughes Company,Energy,48384667648.0,18264000000.0,0.363134,0.45,2026-12-28,yfinance
+APA,APA Corporation,Energy,14150436864.0,3426000000.0,0.455076,0.45,2026-12-28,yfinance
+CVI,"CVR Energy, Inc.",Energy,3119099904.0,1798000000.0,0.604017,0.45,2026-12-28,yfinance
+CTRA,Coterra Energy Inc.,Energy,24724652032.0,4017000000.0,0.303225,0.45,2026-07-07,cached — fetch failed 2026-12-28
+EQT,EQT Corporation,Energy,29788663808.0,5552552000.0,0.301715,0.45,2026-12-28,yfinance
+RRC,Range Resources Corporation,Energy,10950752256.0,918257000.0,0.363871,0.45,2026-12-28,yfinance
+AR,Antero Resources Corporation,Energy,10411911168.0,4652965000.0,0.371618,0.45,2026-12-28,yfinance
+NOV,NOV Inc.,Energy,6408311808.0,2319000000.0,0.353265,0.45,2026-12-28,yfinance
+BA,The Boeing Company,Industrials,127330844672.0,45920000000.0,0.347777,0.4,2026-12-28,yfinance
+CAT,Caterpillar Inc.,Industrials,267049664512.0,45201000000.0,0.4372,0.4,2026-12-28,yfinance
+GE,GE Aerospace,Industrials,370906169344.0,19325000000.0,0.354425,0.4,2026-12-28,yfinance
+HON,Honeywell International Inc.,Industrials,74693500928.0,16593000000.0,0.284373,0.4,2026-12-28,yfinance
+RTX,RTX Corporation,Industrials,284610494464.0,38874000000.0,0.257618,0.4,2026-12-28,yfinance
+LMT,Lockheed Martin Corporation,Industrials,144675897344.0,20498000000.0,0.313547,0.4,2026-12-28,yfinance
+UPS,"United Parcel Service, Inc.",Industrials,98216992768.0,30290000000.0,0.301717,0.4,2026-12-28,yfinance
+FDX,FedEx Corporation,Industrials,73814949888.0,34128000000.0,0.291948,0.4,2026-12-28,yfinance
+DE,Deere & Company,Industrials,171602100224.0,64180000000.0,0.337781,0.4,2026-12-28,yfinance
+MMM,3M Company,Industrials,97431937024.0,14997000000.0,0.278598,0.4,2026-12-28,yfinance
+NOC,Northrop Grumman Corporation,Industrials,82560786432.0,16635000000.0,0.29192,0.4,2026-12-28,yfinance
+GD,General Dynamics Corporation,Industrials,103063322624.0,9030000000.0,0.232772,0.4,2026-12-28,yfinance
+HII,"Huntington Ingalls Industries, Inc.",Industrials,12610333696.0,2929000000.0,0.401288,0.4,2026-12-28,yfinance
+LHX,"L3Harris Technologies, Inc.",Industrials,51062755328.0,10996000000.0,0.299251,0.4,2026-12-28,yfinance
+TDG,TransDigm Group Incorporated,Industrials,71022198784.0,34785000000.0,0.29149,0.4,2026-12-28,yfinance
+HWM,Howmet Aerospace Inc.,Industrials,98552201216.0,4621000000.0,0.388488,0.4,2026-12-28,yfinance
+TXT,Textron Inc.,Industrials,13940771840.0,3804000000.0,0.296276,0.4,2026-12-28,yfinance
+WWD,"Woodward, Inc.",Industrials,21827723264.0,1440657000.0,0.397419,0.4,2026-12-28,yfinance
+AXON,"Axon Enterprise, Inc.",Industrials,35058409472.0,2968898000.0,0.673582,0.4,2026-12-28,yfinance
+IR,Ingersoll Rand Inc.,Industrials,32770326528.0,4838800000.0,0.345425,0.4,2026-12-28,yfinance
+ITW,Illinois Tool Works Inc.,Industrials,80427180032.0,9372000000.0,0.221182,0.4,2026-12-28,yfinance
+EMR,Emerson Electric Co.,Industrials,90297360384.0,12869000000.0,0.337665,0.4,2026-12-28,yfinance
+ETN,Eaton Corporation plc,Industrials,130141667328.0,20922000000.0,0.457064,0.4,2026-12-28,yfinance
+ROK,"Rockwell Automation, Inc.",Industrials,44387504128.0,3639000000.0,0.363243,0.4,2026-12-28,yfinance
+AME,"AMETEK, Inc.",Industrials,55428456448.0,6669387000.0,0.265666,0.4,2026-12-28,yfinance
+PH,Parker-Hannifin Corporation,Industrials,120818384896.0,17478000000.0,0.285574,0.4,2026-12-28,yfinance
+DOV,Dover Corporation,Industrials,26148646912.0,3264590000.0,0.269089,0.4,2026-12-28,yfinance
+FAST,Fastenal Company,Industrials,60336930816.0,451700000.0,0.251969,0.4,2026-12-28,yfinance
+GWW,"W.W. Grainger, Inc.",Industrials,66802384896.0,3068000000.0,0.246394,0.4,2026-12-28,yfinance
+MSC,Studio City International Holdings Limited,Consumer Cyclical,209921120.0,1958982000.0,0.961783,0.4,2026-12-28,yfinance
+CTAS,Cintas Corporation,Industrials,91341348864.0,2711374000.0,0.242386,0.4,2026-12-28,yfinance
+VRSK,"Verisk Analytics, Inc.",Industrials,27631611904.0,4632800000.0,0.369981,0.4,2026-12-28,yfinance
+BR,"Broadridge Financial Solutions, Inc.",Technology,22474776576.0,3601700000.0,0.313071,0.35,2026-12-28,yfinance
+PAYC,"Paycom Software, Inc.",Technology,11188443136.0,823500000.0,0.463284,0.35,2026-12-28,yfinance
+ADP,"Automatic Data Processing, Inc.",Technology,126311170048.0,5273300000.0,0.282386,0.35,2026-12-28,yfinance
+PAYX,"Paychex, Inc.",Technology,40674328576.0,4620900000.0,0.31563,0.35,2026-12-28,yfinance
+NEE,"NextEra Energy, Inc.",Utilities,176582688768.0,113932000000.0,0.214183,0.4,2026-12-28,yfinance
+DUK,Duke Energy Corporation,Utilities,101245124608.0,93780000000.0,0.1662,0.4,2026-12-28,yfinance
+SO,The Southern Company,Utilities,110348656640.0,75495000000.0,0.176306,0.4,2026-12-28,yfinance
+D,"Dominion Energy, Inc.",Utilities,59115634688.0,54646000000.0,0.207754,0.4,2026-12-28,yfinance
+AEP,"American Electric Power Company, Inc.",Utilities,69198405632.0,55095000000.0,0.188756,0.4,2026-12-28,yfinance
+EXC,Exelon Corporation,Utilities,45711384576.0,53193000000.0,0.19768,0.4,2026-12-28,yfinance
+XEL,Xcel Energy Inc.,Utilities,51298603008.0,42713000000.0,0.193254,0.4,2026-12-28,yfinance
+ES,Eversource Energy,Utilities,26581936128.0,29178907000.0,0.211227,0.4,2026-12-28,yfinance
+ED,"Consolidated Edison, Inc.",Utilities,43959320576.0,27989000000.0,0.175847,0.4,2026-12-28,yfinance
+PCG,PG&E Corporation,Utilities,32937336832.0,65478000000.0,0.368473,0.4,2026-12-28,yfinance
+EIX,Edison International,Utilities,25034256384.0,42714000000.0,0.385996,0.4,2026-12-28,yfinance
+WEC,"WEC Energy Group, Inc.",Utilities,38942822400.0,23173800000.0,0.171177,0.4,2026-12-28,yfinance
+DTE,DTE Energy Company,Utilities,28743159808.0,28782000000.0,0.18042,0.4,2026-12-28,yfinance
+ETR,Entergy Corporation,Utilities,51070164992.0,34812523000.0,0.212209,0.4,2026-12-28,yfinance
+FE,FirstEnergy Corp.,Utilities,26873659392.0,30052000000.0,0.162045,0.4,2026-12-28,yfinance
+AES,The AES Corporation,Utilities,10732012544.0,33264000000.0,0.258901,0.4,2026-12-02,cached — fetch failed 2026-12-28
+NRG,"NRG Energy, Inc.",Utilities,22491179008.0,23130000000.0,0.547051,0.4,2026-12-28,yfinance
+VST,Vistra Corp.,Utilities,49789198336.0,21146000000.0,0.543447,0.4,2026-12-28,yfinance
+PLD,"Prologis, Inc.",Real Estate,129608572928.0,36832482000.0,0.212118,0.5,2026-12-28,yfinance
+AMT,American Tower Corporation,Real Estate,95136456704.0,45294200000.0,0.287033,0.5,2026-12-28,yfinance
+EQIX,"Equinix, Inc.",Real Estate,106376806400.0,26411000000.0,0.276019,0.5,2026-12-28,yfinance
+SPG,"Simon Property Group, Inc.",Real Estate,84937392128.0,29148864000.0,0.195768,0.5,2026-12-28,yfinance
+O,Realty Income Corporation,Real Estate,57419325440.0,31964157000.0,0.169443,0.5,2026-12-28,yfinance
+WELL,Welltower Inc.,Real Estate,195622354944.0,21163221000.0,0.23193,0.5,2026-12-28,yfinance
+DLR,"Digital Realty Trust, Inc.",Real Estate,67076960256.0,20687049000.0,0.295082,0.5,2026-12-28,yfinance
+PSA,Public Storage,Real Estate,61247594496.0,12192033000.0,0.230482,0.5,2026-12-28,yfinance
+EXR,Extra Space Storage Inc.,Real Estate,34732109824.0,14171522000.0,0.21957,0.5,2026-12-28,yfinance
+VICI,VICI Properties Inc.,Real Estate,26618742784.0,17825748000.0,0.198283,0.5,2026-12-28,yfinance
+WPC,W. P. Carey Inc.,Real Estate,15303575552.0,8783517000.0,0.179842,0.5,2026-12-28,yfinance
+NNN,"NNN REIT, Inc.",Real Estate,8109047296.0,4993904000.0,0.171333,0.5,2026-12-28,yfinance
+ARE,"Alexandria Real Estate Equities, Inc.",Real Estate,7009094656.0,13251024000.0,0.445018,0.5,2026-12-28,yfinance
+BXP,"BXP, Inc.",Real Estate,11613419520.0,17325688000.0,0.287527,0.5,2026-12-28,yfinance
+KIM,Kimco Realty Corporation,Real Estate,16731824128.0,8590027000.0,0.179484,0.5,2026-12-28,yfinance
+UAL,"United Airlines Holdings, Inc.",Industrials,34945638400.0,34294000000.0,0.503981,0.4,2026-12-28,yfinance
+DAL,"Delta Air Lines, Inc.",Industrials,55070556160.0,18835000000.0,0.397103,0.4,2026-12-28,yfinance
+ALK,"Alaska Air Group, Inc.",Industrials,4140021504.0,7519000000.0,0.550387,0.4,2026-12-28,yfinance
+NCLH,Norwegian Cruise Line Holdings Ltd.,Consumer Cyclical,8191177216.0,15086503000.0,0.555412,0.4,2026-12-28,yfinance
+RCL,Royal Caribbean Cruises Ltd.,Consumer Cyclical,81383374848.0,23170000000.0,0.471212,0.4,2026-12-28,yfinance
+HLT,Hilton Worldwide Holdings Inc.,Consumer Cyclical,79578677248.0,13972000000.0,0.235302,0.4,2026-12-28,yfinance
+MAR,"Marriott International, Inc.",Consumer Cyclical,104595709952.0,17678000000.0,0.263097,0.4,2026-12-28,yfinance
+H,Hyatt Hotels Corporation,Consumer Cyclical,17010070528.0,4648000000.0,0.335768,0.4,2026-12-28,yfinance
+T,AT&T Inc.,Communication Services,165750931456.0,178147000000.0,0.294453,0.4,2026-12-28,yfinance
+VZ,Verizon Communications Inc.,Communication Services,213457174528.0,188968000000.0,0.268876,0.4,2026-12-28,yfinance
+TMUS,"T-Mobile US, Inc.",Communication Services,182740402176.0,118040000000.0,0.361579,0.4,2026-12-28,yfinance
+LUMN,"Lumen Technologies, Inc.",Communication Services,5168307712.0,13475000000.0,0.745165,0.4,2026-12-28,yfinance
+DIS,The Walt Disney Company,Communication Services,230942703616.0,47318000000.0,0.266681,0.4,2026-12-28,yfinance
+NFLX,"Netflix, Inc.",Communication Services,265351610368.0,15132394000.0,0.358664,0.4,2026-12-28,yfinance
+WBD,"Warner Bros. Discovery, Inc.",Communication Services,77595885568.0,32023000000.0,0.264639,0.4,2026-10-07,cached — fetch failed 2026-12-28
+FOX,Fox Corporation,Communication Services,27826239488.0,7579000000.0,0.357678,0.4,2026-12-28,yfinance
+CMCSA,Comcast Corporation,Communication Services,97954504704.0,87366000000.0,0.339081,0.4,2026-12-28,yfinance
+CHTR,"Charter Communications, Inc.",Communication Services,33319702528.0,109928000000.0,0.600418,0.4,2026-12-28,yfinance
+EA,Electronic Arts Inc.,Communication Services,52925640704.0,1548000000.0,0.174459,0.4,2026-08-14,cached — fetch failed 2026-12-28
+TTWO,"Take-Two Interactive Software, Inc.",Communication Services,39544168448.0,2911400000.0,0.390897,0.4,2026-12-28,yfinance
+LYV,"Live Nation Entertainment, Inc.",Communication Services,46392152064.0,11905176000.0,0.279641,0.4,2026-12-28,yfinance
+LIN,Linde plc,Basic Materials,234582638592.0,26702000000.0,0.190382,0.45,2026-12-28,yfinance
+APD,"Air Products and Chemicals, Inc.",Basic Materials,66235932672.0,18295200000.0,0.234428,0.45,2026-12-28,yfinance
+ECL,Ecolab Inc.,Basic Materials,86302736384.0,13939400000.0,0.219013,0.45,2026-12-28,yfinance
+DD,"DuPont de Nemours, Inc.",Basic Materials,20294012928.0,3094000000.0,0.310367,0.45,2026-12-28,yfinance
+DOW,Dow Inc.,Basic Materials,19034474496.0,18908000000.0,0.411625,0.45,2026-12-28,yfinance
+LYB,LyondellBasell Industries N.V.,Basic Materials,15324926976.0,13568000000.0,0.426522,0.45,2026-12-28,yfinance
+PPG,"PPG Industries, Inc.",Basic Materials,25973506048.0,7463000000.0,0.318297,0.45,2026-12-28,yfinance
+SHW,The Sherwin-Williams Company,Basic Materials,83886628864.0,13981800000.0,0.298987,0.45,2026-12-28,yfinance
+NEM,Newmont Corporation,Basic Materials,111796404224.0,5584000000.0,0.494098,0.45,2026-12-28,yfinance
+FCX,Freeport-McMoRan Inc.,Basic Materials,72937799680.0,10356000000.0,0.512808,0.45,2026-12-28,yfinance
+NUE,Nucor Corporation,Basic Materials,62477119488.0,7093000000.0,0.342475,0.45,2026-12-28,yfinance
+STLD,"Steel Dynamics, Inc.",Basic Materials,31885160448.0,4203893000.0,0.385697,0.45,2026-12-28,yfinance
+CLF,Cleveland-Cliffs Inc.,Basic Materials,7762979328.0,7645000000.0,0.681842,0.45,2026-12-28,yfinance
+AA,Alcoa Corporation,Basic Materials,9501595648.0,4822000000.0,0.523061,0.45,2026-12-28,yfinance
+CF,"CF Industries Holdings, Inc.",Basic Materials,16242745344.0,3656000000.0,0.440885,0.45,2026-12-28,yfinance
+MOS,The Mosaic Company,Basic Materials,6930299392.0,6125000000.0,0.484724,0.45,2026-12-28,yfinance
+IFF,International Flavors & Fragrances Inc.,Basic Materials,19690770432.0,6794000000.0,0.35202,0.45,2026-12-28,yfinance
+ALB,Albemarle Corporation,Basic Materials,9650255872.0,1881352000.0,0.520525,0.45,2026-12-28,yfinance
+MP,MP Materials Corp.,Basic Materials,7490820096.0,936253000.0,0.692735,0.45,2026-12-28,yfinance
+BIIB,Biogen Inc.,Healthcare,45092556800.0,7801300000.0,0.382927,0.35,2026-12-28,yfinance
+REGN,"Regeneron Pharmaceuticals, Inc.",Healthcare,108296454144.0,2707000000.0,0.33003,0.35,2026-12-28,yfinance
+VRTX,Vertex Pharmaceuticals Incorporated,Healthcare,132787822592.0,6478400000.0,0.302993,0.35,2026-12-28,yfinance
+MRNA,"Moderna, Inc.",Healthcare,93845757952.0,4229000000.0,1.30723,0.35,2026-12-28,yfinance
+BNTX,BioNTech SE,Healthcare,20387135488.0,359800000.0,0.471486,0.35,2026-12-28,yfinance
+ALNY,"Alnylam Pharmaceuticals, Inc.",Healthcare,23346659328.0,1261993000.0,0.599929,0.35,2026-12-28,yfinance
+INCY,Incyte Corporation,Healthcare,23315380224.0,37412000.0,0.332509,0.35,2026-12-28,yfinance
+IONS,"Ionis Pharmaceuticals, Inc.",Healthcare,4440092672.0,1629186000.0,0.525422,0.35,2026-12-28,yfinance
+RARE,Ultragenyx Pharmaceutical Inc.,Healthcare,1897826176.0,36000000.0,0.801693,0.35,2026-12-28,yfinance
+FATE,"Fate Therapeutics, Inc.",Healthcare,111721904.0,74493000.0,0.928872,0.35,2026-12-28,yfinance
+TSM,Taiwan Semiconductor Manufacturing Company Limited,Technology,1781501526016.0,1065988362000.0,0.474151,0.35,2026-12-28,yfinance
+AVGO,Broadcom Inc.,Technology,1898377510912.0,59419000000.0,0.502214,0.35,2026-12-28,yfinance
+ASML,ASML Holding N.V.,Technology,531090210816.0,1963000000.0,0.509108,0.35,2026-12-28,yfinance
+MRVL,"Marvell Technology, Inc.",Technology,142627209216.0,5286100000.0,0.886454,0.35,2026-12-28,yfinance
+MPWR,"Monolithic Power Systems, Inc.",Technology,69181554688.0,21371000.0,0.668228,0.35,2026-12-28,yfinance
+ON,ON Semiconductor Corporation,Technology,26461612032.0,4485900000.0,0.688517,0.35,2026-12-28,yfinance
+WOLF,"Wolfspeed, Inc.",Technology,1410810880.0,1786600000.0,1.224009,0.35,2026-12-28,yfinance
+NXPI,NXP Semiconductors N.V.,Technology,67308232704.0,10978000000.0,0.521916,0.35,2026-12-28,yfinance
+STM,STMicroelectronics N.V.,Technology,39985065984.0,3427000000.0,0.668949,0.35,2026-12-28,yfinance
+SWKS,"Skyworks Solutions, Inc.",Technology,18386767872.0,2651200000.0,0.532386,0.35,2026-12-28,yfinance
+QRVO,"Qorvo, Inc.",Technology,10072263680.0,1549138000.0,0.39431,0.35,2026-10-06,cached — fetch failed 2026-12-28
+ENTG,"Entegris, Inc.",Technology,22082738176.0,3361000000.0,0.772198,0.35,2026-12-28,yfinance
+MKSI,MKS Inc.,Technology,12779593728.0,4015000000.0,0.670053,0.35,2026-12-28,yfinance
+SAP,SAP SE,Technology,236265619456.0,10588000000.0,0.40691,0.35,2026-12-28,yfinance
+INTU,Intuit Inc.,Technology,74040156160.0,7711000000.0,0.542089,0.35,2026-12-28,yfinance
+ADSK,"Autodesk, Inc.",Technology,45282639872.0,3705000000.0,0.418388,0.35,2026-12-28,yfinance
+PTC,PTC Inc.,Technology,21469337600.0,1796831000.0,0.450554,0.35,2026-12-28,yfinance
+PRGS,Progress Software Corporation,Technology,1244414720.0,1265033000.0,0.619356,0.35,2026-12-28,yfinance
+GWRE,"Guidewire Software, Inc.",Technology,10834618368.0,714987000.0,0.64171,0.35,2026-12-28,yfinance
+VEEV,Veeva Systems Inc.,Healthcare,45486841856.0,151695000.0,0.419369,0.35,2026-12-28,yfinance
+TTD,"The Trade Desk, Inc.",Communication Services,7225252864.0,581290000.0,0.620311,0.4,2026-12-28,yfinance
+ROKU,Roku Inc,Communication Services,23933745152.0,400479000.0,0.148218,0.4,2026-12-04,cached — fetch failed 2026-12-28
+ZM,"Zoom Communications, Inc.",Technology,25454008320.0,60272000.0,0.471519,0.35,2026-12-28,yfinance
+DOCN,"DigitalOcean Holdings, Inc.",Technology,9436205056.0,2051840000.0,0.912232,0.35,2026-12-28,yfinance
+BOX,"Box, Inc.",Technology,6301153792.0,525358000.0,0.393935,0.35,2026-12-28,yfinance
+DELL,Dell Technologies Inc.,Technology,219642331136.0,34466000000.0,0.845088,0.35,2026-12-28,yfinance
+HPQ,HP Inc.,Technology,28527628288.0,10339000000.0,0.484553,0.35,2026-12-28,yfinance
+HPE,Hewlett Packard Enterprise Company,Technology,65166548992.0,20244000000.0,0.677168,0.35,2026-12-28,yfinance
+WDC,Western Digital Corporation,Technology,132327022592.0,789000000.0,0.867848,0.35,2026-12-28,yfinance
+STX,Seagate Technology Holdings plc,Technology,136920571904.0,2672000000.0,0.816639,0.35,2026-12-28,yfinance
+NTAP,"NetApp, Inc.",Technology,39147126784.0,2534000000.0,0.515462,0.35,2026-12-28,yfinance
+PSTG,Everpure Inc,Technology,22405251072.0,230961000.0,0.690577,0.35,2026-06-18,cached — fetch failed 2026-12-28
+SMCI,"Super Micro Computer, Inc.",Technology,17591482368.0,8688988000.0,0.995052,0.35,2026-12-28,yfinance
+VIAV,Viavi Solutions Inc.,Technology,8076082688.0,696600000.0,0.84493,0.35,2026-12-28,yfinance
+CIEN,Ciena Corporation,Technology,37307478016.0,3285877000.0,0.854468,0.35,2026-12-28,yfinance
+FFIV,"F5, Inc.",Technology,25410007040.0,245585000.0,0.467363,0.35,2026-12-28,yfinance
+AKAM,"Akamai Technologies, Inc.",Technology,16844524544.0,9448299000.0,0.640736,0.35,2026-12-28,yfinance
+LDOS,"Leidos Holdings, Inc.",Technology,16965192704.0,6564000000.0,0.371455,0.35,2026-12-28,yfinance
+SAIC,Science Applications International Corporation,Technology,6239386112.0,2705000000.0,0.392848,0.35,2026-12-28,yfinance
+BAH,Booz Allen Hamilton Holding Corporation,Industrials,12829247488.0,4708000000.0,0.430663,0.4,2026-12-28,yfinance
+CTSH,Cognizant Technology Solutions Corporation,Technology,27201800192.0,2132000000.0,0.444664,0.35,2026-12-28,yfinance
+ACN,Accenture plc,Technology,134684286976.0,13396990000.0,0.520585,0.35,2026-12-28,yfinance
+WIT,Wipro Limited,Technology,20283523072.0,221065000000.0,0.470771,0.35,2026-12-28,yfinance
+INFY,Infosys Limited,Technology,47777538048.0,890000000.0,0.415829,0.35,2026-12-28,yfinance
+WIX,Wix.com Ltd.,Technology,2513459968.0,2021411000.0,0.755676,0.35,2026-12-28,yfinance
+SHOP,Shopify Inc.,Technology,224683081728.0,188000000.0,0.61412,0.35,2026-12-28,yfinance
+PYPL,"PayPal Holdings, Inc.",Financial Services,47198003200.0,13472000000.0,0.437754,0.55,2026-12-28,yfinance
+AFRM,"Affirm Holdings, Inc.",Financial Services,22893611008.0,10449463000.0,0.572795,0.55,2026-12-28,yfinance
+SOFI,"SoFi Technologies, Inc.",Financial Services,16936947712.0,3979409000.0,0.540555,0.55,2026-12-28,yfinance
+NU,Nu Holdings Ltd.,Financial Services,63892844544.0,1967353000.0,0.496771,0.55,2026-12-28,yfinance
+MELI,"MercadoLibre, Inc.",Consumer Cyclical,76675072000.0,16154000000.0,0.42058,0.4,2026-12-28,yfinance
+SE,Sea Limited,Consumer Cyclical,46285455360.0,3355928000.0,0.511178,0.4,2026-12-28,yfinance
+GRAB,Grab Holdings Limited,Technology,10833289216.0,2070000000.0,0.393141,0.35,2026-12-28,yfinance
+BIDU,"Baidu, Inc.",Communication Services,20858175488.0,114603000000.0,0.468989,0.4,2026-12-28,yfinance
+JD,"JD.com, Inc.",Consumer Cyclical,37164544000.0,110537000000.0,0.317858,0.4,2026-12-28,yfinance
+PDD,PDD Holdings Inc.,Consumer Cyclical,126682284032.0,4780000000.0,0.355704,0.4,2026-12-28,yfinance
+BABA,Alibaba Group Holding Limited,Consumer Cyclical,206953807872.0,267209000000.0,0.414804,0.4,2026-12-28,yfinance
+TCOM,Trip.com Group Limited,Consumer Cyclical,26923046912.0,26964000000.0,0.371533,0.4,2026-12-28,yfinance
+NTES,"NetEase, Inc.",Communication Services,71418486784.0,11876923000.0,0.360697,0.4,2026-12-28,yfinance
+ALLY,Ally Financial Inc.,Financial Services,11466676224.0,24019000000.0,0.281057,0.55,2026-12-28,yfinance
+SLM,SLM Corporation,Financial Services,2786194432.0,6434652000.0,0.414354,0.55,2026-12-28,yfinance
+NAVI,"Navient Holdings, Inc.",Financial Services,571799488.0,43001000000.0,0.541739,0.55,2026-12-28,yfinance
+OMF,"OneMain Holdings, Inc.",Financial Services,6254183424.0,24074000000.0,0.286025,0.55,2026-12-28,yfinance
+CACC,Credit Acceptance Corporation,Financial Services,4657202176.0,6723700000.0,0.420745,0.55,2026-12-28,yfinance
+TREE,"LendingTree, Inc.",Financial Services,516264288.0,375833000.0,0.742486,0.55,2026-12-28,yfinance
+LC,LendingClub Corporation,Financial Services,2215891200.0,12481000.0,0.561334,0.55,2026-07-10,cached — fetch failed 2026-12-28
+LPLA,LPL Financial Holdings Inc.,Financial Services,19781691392.0,8022692000.0,0.406006,0.55,2026-12-28,yfinance
+RJF,"Raymond James Financial, Inc.",Financial Services,29553195008.0,4472000000.0,0.259108,0.55,2026-12-28,yfinance
+SF,Stifel Financial Corp.,Financial Services,9680991232.0,1503661000.0,0.272681,0.55,2026-12-28,yfinance
+HLI,"Houlihan Lokey, Inc.",Financial Services,8904028160.0,494000000.0,0.319815,0.55,2026-12-28,yfinance
+LAZ,"Lazard, Inc.",Financial Services,3704482560.0,2161007000.0,0.447435,0.55,2026-12-28,yfinance
+EVR,Evercore Inc.,Financial Services,10597012480.0,1218246000.0,0.403852,0.55,2026-12-28,yfinance
+PJT,PJT Partners Inc.,Financial Services,5117953024.0,429321000.0,0.34594,0.55,2026-12-28,yfinance
+MKTX,MarketAxess Holdings Inc.,Financial Services,5883405312.0,153089000.0,0.346228,0.55,2026-12-21,cached — fetch failed 2026-12-28
+CBOE,"Cboe Global Markets, Inc.",Financial Services,39337193472.0,1552300000.0,0.375374,0.55,2026-12-28,yfinance
+NDAQ,"Nasdaq, Inc.",Financial Services,63743021056.0,9216000000.0,0.293999,0.55,2026-12-28,yfinance
+IEX,IDEX Corporation,Industrials,16956945408.0,1778700000.0,0.236905,0.4,2026-12-28,yfinance
+BEN,Franklin Templeton Inc.,Financial Services,16087374848.0,18305400000.0,0.303054,0.55,2026-12-28,yfinance
+IVZ,Invesco Ltd.,Financial Services,12328785920.0,9200900000.0,0.365164,0.55,2026-12-28,yfinance
+TROW,"T. Rowe Price Group, Inc.",Financial Services,20300097536.0,418600000.0,0.259293,0.55,2026-12-28,yfinance
+WTW,Willis Towers Watson Public Limited Company,Financial Services,33012488192.0,7098000000.0,0.322154,0.55,2026-12-28,yfinance
+AFG,"American Financial Group, Inc.",Financial Services,12208813056.0,1821000000.0,0.177485,0.55,2026-12-28,yfinance
+RLI,RLI Corp.,Financial Services,5696559104.0,297044000.0,0.268921,0.55,2026-12-28,yfinance
+CINF,Cincinnati Financial Corporation,Financial Services,27799183360.0,875000000.0,0.210741,0.55,2026-12-28,yfinance
+HIG,"The Hartford Insurance Group, Inc.",Financial Services,34747695104.0,4375000000.0,0.202768,0.55,2026-12-28,yfinance
+L,Loews Corporation,Financial Services,21528897536.0,8938000000.0,0.160291,0.55,2026-12-28,yfinance
+MKL,Markel Group Inc.,Financial Services,23083538432.0,4359807000.0,0.191069,0.55,2026-12-28,yfinance
+WRB,W. R. Berkley Corporation,Financial Services,27885973504.0,2838940000.0,0.210784,0.55,2026-12-28,yfinance
+ERIE,Erie Indemnity Company,Financial Services,13457059840.0,54307000.0,0.383262,0.55,2026-12-28,yfinance
+RE,Everest Group Ltd.,Financial Services,18000000000.0,3500000000.0,0.225,0.55,2026-04-21,cached — fetch failed 2026-12-28
+RNR,RenaissanceRe Holdings Ltd.,Financial Services,13436472320.0,2331768000.0,0.232932,0.55,2026-12-28,yfinance
+DXCM,"DexCom, Inc.",Healthcare,30402957312.0,1392900000.0,0.419149,0.35,2026-12-28,yfinance
+PODD,Insulet Corporation,Healthcare,9965149184.0,962100000.0,0.470748,0.35,2026-12-28,yfinance
+ALGN,"Align Technology, Inc.",Healthcare,10331499520.0,146459000.0,0.402121,0.35,2026-12-28,yfinance
+TECH,Bio-Techne Corporation,Healthcare,11466051584.0,285555000.0,0.419342,0.35,2026-12-03,cached — fetch failed 2026-12-28
+XRAY,DENTSPLY SIRONA Inc.,Healthcare,1537672576.0,2287000000.0,0.501915,0.35,2026-12-28,yfinance
+HSIC,"Henry Schein, Inc.",Healthcare,9511841792.0,3891000000.0,0.254045,0.35,2026-12-28,yfinance
+PRGO,Perrigo Company plc,Healthcare,2303417088.0,3294100000.0,0.506837,0.35,2026-12-28,yfinance
+CVS,CVS Health Corporation,Healthcare,102345138176.0,75297000000.0,0.354692,0.35,2026-12-28,yfinance
+JAZZ,Jazz Pharmaceuticals plc,Healthcare,15423666176.0,5645000000.0,0.323315,0.35,2026-12-28,yfinance
+UTHR,United Therapeutics Corporation,Healthcare,24064759808.0,0.0,0.362711,0.35,2026-12-28,yfinance
+BMRN,BioMarin Pharmaceutical Inc.,Healthcare,12346102784.0,4190210000.0,0.320072,0.35,2026-12-28,yfinance
+SRPT,"Sarepta Therapeutics, Inc.",Healthcare,1477173760.0,1053027000.0,0.677551,0.35,2026-12-28,yfinance
+PCVX,"Vaxcyte, Inc.",Healthcare,7052263936.0,221835000.0,0.607684,0.35,2026-12-28,yfinance
+KRYS,"Krystal Biotech, Inc.",Healthcare,10453058560.0,8588000.0,0.410642,0.35,2026-12-28,yfinance
+SMMT,Summit Therapeutics Inc.,Healthcare,17590808576.0,19982000.0,1.050574,0.35,2026-12-28,yfinance
+LEGN,Legend Biotech Corporation,Healthcare,3072469248.0,167400000.0,0.787123,0.35,2026-12-28,yfinance
+CRVS,"Corvus Pharmaceuticals, Inc.",Healthcare,849435968.0,632000.0,1.195932,0.35,2026-12-28,yfinance
+PHAT,"Phathom Pharmaceuticals, Inc.",Healthcare,455232512.0,167957000.0,0.761581,0.35,2026-12-28,yfinance
+RCKT,"Rocket Pharmaceuticals, Inc.",Healthcare,243977712.0,55042000.0,0.692061,0.35,2026-12-28,yfinance
+ETSY,"Etsy, Inc.",Consumer Cyclical,6468027904.0,3079272000.0,0.497858,0.4,2026-12-28,yfinance
+W,Wayfair Inc.,Consumer Cyclical,13337788416.0,3436000000.0,0.67144,0.4,2026-12-28,yfinance
+CHWY,"Chewy, Inc.",Consumer Cyclical,10677088256.0,1118900000.0,0.549992,0.4,2026-12-28,yfinance
+PETS,"PetMed Express, Inc.",Healthcare,21330914.0,291000.0,0.578325,0.35,2026-12-28,yfinance
+PRTS,"CarParts.com, Inc.",Consumer Cyclical,48496416.0,49503000.0,0.747565,0.4,2026-12-28,yfinance
+AN,"AutoNation, Inc.",Consumer Cyclical,5738328576.0,11365900000.0,0.343833,0.4,2026-12-28,yfinance
+KMX,"CarMax, Inc.",Consumer Cyclical,8524761088.0,17871239000.0,0.490332,0.4,2026-12-28,yfinance
+PAG,"Penske Automotive Group, Inc.",Consumer Cyclical,14095602688.0,9250900000.0,0.263277,0.4,2026-12-28,yfinance
+LAD,"Lithia Motors, Inc.",Consumer Cyclical,6223834624.0,16876200000.0,0.405944,0.4,2026-12-28,yfinance
+GPC,Genuine Parts Company,Consumer Cyclical,16460353536.0,6824139000.0,0.346446,0.4,2026-12-28,yfinance
+AAP,"Advance Auto Parts, Inc.",Consumer Cyclical,2190707968.0,5183000000.0,0.575428,0.4,2026-12-28,yfinance
+AZO,"AutoZone, Inc.",Consumer Cyclical,48802254848.0,12862414000.0,0.315382,0.4,2026-12-28,yfinance
+ORLY,"O'Reilly Automotive, Inc.",Consumer Cyclical,72649572352.0,10296432000.0,0.264685,0.4,2026-12-28,yfinance
+BBY,"Best Buy Co., Inc.",Consumer Cyclical,19794657280.0,4133000000.0,0.395623,0.4,2026-12-28,yfinance
+PVH,PVH Corp.,Consumer Cyclical,3947860480.0,4162700000.0,0.478226,0.4,2026-12-28,yfinance
+RL,Ralph Lauren Corporation,Consumer Cyclical,22708355072.0,3002800000.0,0.362012,0.4,2026-12-28,yfinance
+VFC,V.F. Corporation,Consumer Cyclical,7034330624.0,5000814000.0,0.464432,0.4,2026-12-28,yfinance
+TPR,"Tapestry, Inc.",Consumer Cyclical,25820301312.0,4229000000.0,0.419912,0.4,2026-12-28,yfinance
+CPRI,Capri Holdings Limited,Consumer Cyclical,1413824000.0,1505000000.0,0.506872,0.4,2026-12-28,yfinance
+KSS,Kohl's Corporation,Consumer Cyclical,2561073408.0,6421000000.0,0.6373,0.4,2026-12-28,yfinance
+DDS,"Dillard's, Inc.",Consumer Cyclical,7229072384.0,456835000.0,0.441047,0.4,2026-12-28,yfinance
+BJ,"BJ's Wholesale Club Holdings, Inc.",Consumer Defensive,12078093312.0,2773323000.0,0.308166,0.35,2026-12-28,yfinance
+SFM,"Sprouts Farmers Market, Inc.",Consumer Defensive,4581194752.0,2235561000.0,0.512344,0.35,2026-12-28,yfinance
+GO,Grocery Outlet Holding Corp.,Consumer Defensive,1105690112.0,1822047000.0,0.575409,0.35,2026-12-28,yfinance
+CASY,"Casey's General Stores, Inc.",Consumer Cyclical,28860145664.0,2888148000.0,0.37352,0.4,2026-12-28,yfinance
+CHEF,"The Chefs' Warehouse, Inc.",Consumer Defensive,5122971648.0,945775000.0,0.382212,0.35,2026-12-28,yfinance
+CARR,Carrier Global Corporation,Industrials,41419358208.0,11876000000.0,0.363561,0.4,2026-12-28,yfinance
+TT,Trane Technologies plc,Industrials,86443958272.0,4217600000.0,0.313659,0.4,2026-12-28,yfinance
+JCI,Johnson Controls International plc,Industrials,85450432512.0,9277000000.0,0.347943,0.4,2026-12-28,yfinance
+OTIS,Otis Worldwide Corporation,Industrials,27253200896.0,8694000000.0,0.242579,0.4,2026-12-28,yfinance
+ALLE,Allegion plc,Industrials,15410584576.0,2032000000.0,0.300281,0.4,2026-12-28,yfinance
+MAS,Masco Corporation,Industrials,14904906752.0,3485000000.0,0.365952,0.4,2026-12-28,yfinance
+SWK,"Stanley Black & Decker, Inc.",Industrials,15174820864.0,4704700000.0,0.381982,0.4,2026-12-28,yfinance
+NVT,nVent Electric plc,Industrials,19500847104.0,2345900000.0,0.565353,0.4,2026-12-28,yfinance
+REXR,"Rexford Industrial Realty, Inc.",Real Estate,8218308096.0,2767195000.0,0.263848,0.5,2026-12-28,yfinance
+GNRC,Generac Holdings Inc.,Industrials,14318395392.0,1509972000.0,0.605308,0.4,2026-12-28,yfinance
+HUBB,Hubbell Incorporated,Industrials,23630999552.0,5306600000.0,0.3431,0.4,2026-12-28,yfinance
+ACHR,Archer Aviation Inc.,Industrials,2735547648.0,180700000.0,0.723557,0.4,2026-12-28,yfinance
+JOBY,"Joby Aviation, Inc.",Industrials,3530493696.0,748581000.0,0.700182,0.4,2026-12-28,yfinance
+SPCE,"Virgin Galactic Holdings, Inc.",Industrials,168670368.0,216340000.0,1.189395,0.4,2026-12-28,yfinance
+RKT,"Rocket Companies, Inc.",Financial Services,44143480832.0,13282000000.0,0.586924,0.55,2026-12-28,yfinance
+OPEN,Opendoor Technologies Inc.,Real Estate,1068193408.0,3070000000.0,0.824873,0.5,2026-12-28,yfinance
+Z,"Zillow Group, Inc.",Communication Services,6149948416.0,480000000.0,0.534767,0.4,2026-12-28,yfinance
+TRGP,Targa Resources Corp.,Energy,67978784768.0,19844500000.0,0.306012,0.45,2026-12-28,yfinance
+WES,"Western Midstream Partners, LP",Energy,17450328064.0,9235159000.0,0.221419,0.45,2026-12-28,yfinance
+AM,Antero Midstream Corporation,Energy,10228653056.0,3204377000.0,0.233291,0.45,2026-12-28,yfinance
+HESM,Hess Midstream LP,Energy,6437919744.0,3599000000.0,0.273558,0.45,2026-12-28,yfinance
+LNG,"Cheniere Energy, Inc.",Energy,64406937600.0,26301000000.0,0.323874,0.45,2026-12-28,yfinance
+ET,Energy Transfer LP,Energy,67455684608.0,70712000000.0,0.185792,0.45,2026-12-28,yfinance
+EPD,Enterprise Products Partners L.P.,Energy,82500927488.0,34214000000.0,0.196859,0.45,2026-12-28,yfinance
+PAA,"Plains All American Pipeline, L.P.",Energy,17443577856.0,10103000000.0,0.207796,0.45,2026-12-28,yfinance
+PAGP,"Plains GP Holdings, L.P.",Energy,6143589376.0,10103000000.0,0.193867,0.45,2026-12-28,yfinance
+KMI,"Kinder Morgan, Inc.",Energy,75656552448.0,32964000000.0,0.227289,0.45,2026-12-28,yfinance
+WMB,"The Williams Companies, Inc.",Energy,92952551424.0,33934000000.0,0.273065,0.45,2026-12-28,yfinance
+OKE,"ONEOK, Inc.",Energy,59936923648.0,28520000000.0,0.283341,0.45,2026-12-28,yfinance
+TALO,Talos Energy Inc.,Energy,2299531520.0,1409398000.0,0.502397,0.45,2026-12-28,yfinance
+SM,SM Energy Company,Energy,7074080768.0,6614000000.0,0.555842,0.45,2026-12-28,yfinance
+CRC,California Resources Corporation,Energy,3701403648.0,1359000000.0,0.359377,0.45,2026-12-28,yfinance
+FSLR,"First Solar, Inc.",Technology,16071656448.0,324974000.0,0.53967,0.35,2026-12-28,yfinance
+ENPH,"Enphase Energy, Inc.",Technology,2899005952.0,581850000.0,0.820628,0.35,2026-12-28,yfinance
+SEDG,"SolarEdge Technologies, Inc.",Technology,1264292096.0,403175000.0,0.952428,0.35,2026-12-28,yfinance
+RUN,Sunrun Inc.,Technology,1991336064.0,15337942000.0,0.811053,0.35,2026-12-28,yfinance
+ARRY,"Array Technologies, Inc.",Technology,593165696.0,759381000.0,0.856068,0.35,2026-12-28,yfinance
+BE,Bloom Energy Corporation,Industrials,61452247040.0,2783362000.0,1.109356,0.4,2026-12-28,yfinance
+PLUG,Plug Power Inc.,Industrials,1521692800.0,888483000.0,0.791777,0.4,2026-12-28,yfinance
+BLDP,Ballard Power Systems Inc.,Industrials,385051392.0,95046000.0,0.764951,0.4,2026-12-28,yfinance
+CHPT,"ChargePoint Holdings, Inc.",Consumer Cyclical,375268480.0,245314000.0,1.01129,0.4,2026-12-28,yfinance
+EVGO,"EVgo, Inc.",Consumer Cyclical,461374400.0,439120000.0,0.796986,0.4,2026-12-28,yfinance
+BLNK,Blink Energy Co.,Industrials,29088630.0,3825000.0,0.971834,0.4,2026-12-28,yfinance
+CEG,Constellation Energy Corporation,Utilities,96245800960.0,23387000000.0,0.504155,0.4,2026-12-28,yfinance
+EQR,Equity Residential,Real Estate,24609972224.0,8565500000.0,0.205004,0.5,2026-08-25,cached — fetch failed 2026-12-28
+AVB,AvalonBay Communities Inc,Real Estate,26283393024.0,9187224000.0,0.234928,0.5,2026-09-24,cached — fetch failed 2026-12-28
+SMPL,The Simply Good Foods Company,Consumer Defensive,1163216256.0,355586000.0,0.541132,0.35,2026-12-28,yfinance
+PR,Permian Resources Corporation,Energy,17385779200.0,3223601000.0,0.360103,0.45,2026-12-28,yfinance
+CHRD,Chord Energy Corporation,Energy,6771283968.0,1664747000.0,0.416203,0.45,2026-12-28,yfinance
+MTDR,Matador Resources Company,Energy,5632998912.0,5101829000.0,0.437064,0.45,2026-12-28,yfinance
+SIRI,Sirius XM Holdings Inc.,Communication Services,11349696512.0,9316000000.0,0.320323,0.4,2026-12-28,yfinance
+ALKS,Alkermes plc,Healthcare,11195061248.0,1571081000.0,0.468253,0.35,2026-12-28,yfinance
+MNDY,monday.com Ltd.,Technology,2813342720.0,192961000.0,0.671805,0.35,2026-12-28,yfinance
+NTRA,"Natera, Inc.",Healthcare,44883251200.0,238844000.0,0.554888,0.35,2026-12-28,yfinance
+CQP,"Cheniere Energy Partners, L.P.",Energy,30374621184.0,14395000000.0,0.319679,0.45,2026-12-28,yfinance
+GAP,"The Gap, Inc.",Consumer Cyclical,6745783296.0,5720000000.0,0.491133,0.4,2026-12-28,yfinance
+FBIN,"Fortune Brands Innovations, Inc.",Industrials,5406044160.0,2563300000.0,0.479787,0.4,2026-12-28,yfinance
+FISV,"Fiserv, Inc.",Unknown,26980139008.0,27274000000.0,0.420732,0.4,2026-12-28,yfinance
+XYZ,"Block, Inc.",Technology,44577447936.0,7535432000.0,0.475891,0.35,2026-12-28,yfinance
+VTRS,Viatris Inc.,Healthcare,22464780288.0,13582000000.0,0.313556,0.35,2026-12-28,yfinance
